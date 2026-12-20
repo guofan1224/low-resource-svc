@@ -1,0 +1,58 @@
+{
+ "started_at": "2026-11-16T22:59:51.694488+08:00",
+ "release": "dafeiyu-v2-a100-40k_30e_2490s",
+ "model": {
+  "release": "dafeiyu-v2-a100-40k_30e_2490s",
+  "training": {
+   "epoch": 30,
+   "step": 2490,
+   "sr": 40000,
+   "version": "v2",
+   "creation_date": "2026-11-16T13:58:28.867624",
+   "dataset_length": "00:45:01",
+   "embedder_model": "contentvec",
+   "vocoder": "HiFi-GAN",
+   "model_name": "dafeiyu-v2-a100-40k"
+  },
+  "published_at": "2026-11-16T14:59:38.207938+00:00",
+  "selection": "highest Dafeiyu generation, then epoch, step and creation_date",
+  "index_vectors": 137002,
+  "index_dimensions": 768,
+  "model": {
+   "path": "models/dafeiyu-v2-a100-40k_30e_2490s/dafeiyu-v2-a100-40k_30e_2490s.pth",
+   "sha256": "472c05d05467aab003ce59d998b4a5eec07f3ba9c013cfc70887c25ca4a8ccc1",
+   "bytes": 55179447,
+   "source": "models/dafeiyu-v2-a100-40k/dafeiyu-v2-a100-40k_30e_2490s.pth"
+  },
+  "index": {
+   "path": "models/dafeiyu-v2-a100-40k_30e_2490s/dafeiyu-v2-a100-40k.index",
+   "sha256": "5b4e2260f2f03267adcc76ee6230fd3c63517d39e04d3df3f3299029a166b439",
+   "bytes": 432783259,
+   "source": "models/dafeiyu-v2-a100-40k/dafeiyu-v2-a100-40k.index"
+  }
+ },
+ "signature": {
+  "model_sha256": "472c05d05467aab003ce59d998b4a5eec07f3ba9c013cfc70887c25ca4a8ccc1",
+  "index_sha256": "5b4e2260f2f03267adcc76ee6230fd3c63517d39e04d3df3f3299029a166b439",
+  "parameters": {
+   "pitch": 0,
+   "f0_method": "rmvpe",
+   "index_rate": 0.5,
+   "volume_envelope": 1.0,
+   "protect": 0.33,
+   "embedder_model": "contentvec",
+   "inference_engine": "torch",
+   "sid": 0
+  },
+  "pipeline_version": 1
+ },
+ "input": "AI翻唱/歌单/metadata/vocals.json",
+ "updated_at": "2026-12-08T15:08:42.077505+08:00",
+ "requested_numbers": [
+  183
+ ],
+ "requested_device": "auto",
+ "device": "mps",
+ "status": "complete",
+ "completed": 189
+}

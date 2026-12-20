@@ -1,0 +1,418 @@
+{
+ "completed_at": "2026-11-16T23:06:07.932845+08:00",
+ "count": 50,
+ "total_duration_seconds": 1772.7020408163266,
+ "total_bytes": 156356220,
+ "format": "WAV PCM signed 16-bit, mono, 44100 Hz",
+ "model": "UVR-MDX-NET-Voc_FT.onnx",
+ "separation_device": [
+  "coreml"
+ ],
+ "processing_seconds": 333.538,
+ "format_checks": 50,
+ "rvc_loader_checks": 50,
+ "hash_checks": 50,
+ "human_listened": false,
+ "checks": [
+  {
+   "id": 1973665667,
+   "number": 1,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 767040
+  },
+  {
+   "id": 1842728629,
+   "number": 2,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 463424
+  },
+  {
+   "id": 3342319503,
+   "number": 3,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 357760
+  },
+  {
+   "id": 3448039922,
+   "number": 4,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 376384
+  },
+  {
+   "id": 1303464858,
+   "number": 5,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 833440
+  },
+  {
+   "id": 1851652156,
+   "number": 6,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 339617
+  },
+  {
+   "id": 1918576268,
+   "number": 7,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 501569
+  },
+  {
+   "id": 1391891631,
+   "number": 8,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 503696
+  },
+  {
+   "id": 1827600686,
+   "number": 9,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 386865
+  },
+  {
+   "id": 3458269805,
+   "number": 10,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 358880
+  },
+  {
+   "id": 2018733994,
+   "number": 11,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 486880
+  },
+  {
+   "id": 2163210456,
+   "number": 12,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 906944
+  },
+  {
+   "id": 3448738711,
+   "number": 13,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 387248
+  },
+  {
+   "id": 1403318151,
+   "number": 14,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 388929
+  },
+  {
+   "id": 1359356908,
+   "number": 15,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 554481
+  },
+  {
+   "id": 1927693793,
+   "number": 16,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 489585
+  },
+  {
+   "id": 2078101758,
+   "number": 17,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 862065
+  },
+  {
+   "id": 1895330088,
+   "number": 18,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 447392
+  },
+  {
+   "id": 1398283847,
+   "number": 19,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 1099680
+  },
+  {
+   "id": 3453962065,
+   "number": 20,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 479489
+  },
+  {
+   "id": 3397415408,
+   "number": 21,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 350833
+  },
+  {
+   "id": 1926623288,
+   "number": 22,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 949920
+  },
+  {
+   "id": 1406649619,
+   "number": 23,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 543712
+  },
+  {
+   "id": 1406083061,
+   "number": 24,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 881168
+  },
+  {
+   "id": 488249475,
+   "number": 25,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 528145
+  },
+  {
+   "id": 3440961675,
+   "number": 26,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 378865
+  },
+  {
+   "id": 306675,
+   "number": 27,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 942880
+  },
+  {
+   "id": 3453304463,
+   "number": 28,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 906448
+  },
+  {
+   "id": 2040015902,
+   "number": 29,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 365600
+  },
+  {
+   "id": 2166584564,
+   "number": 30,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 890977
+  },
+  {
+   "id": 1399112638,
+   "number": 31,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 563040
+  },
+  {
+   "id": 2647831829,
+   "number": 32,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 418096
+  },
+  {
+   "id": 1443838552,
+   "number": 33,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 672960
+  },
+  {
+   "id": 420401511,
+   "number": 34,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 402481
+  },
+  {
+   "id": 3455079379,
+   "number": 35,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 702880
+  },
+  {
+   "id": 1806634682,
+   "number": 36,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 710641
+  },
+  {
+   "id": 465921195,
+   "number": 37,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 494096
+  },
+  {
+   "id": 2640844059,
+   "number": 38,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 448000
+  },
+  {
+   "id": 26387325,
+   "number": 39,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 453296
+  },
+  {
+   "id": 1964850580,
+   "number": 40,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 480864
+  },
+  {
+   "id": 1457113272,
+   "number": 41,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 462880
+  },
+  {
+   "id": 3445520471,
+   "number": 42,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 478001
+  },
+  {
+   "id": 1940109458,
+   "number": 43,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 494080
+  },
+  {
+   "id": 2032201541,
+   "number": 44,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 365233
+  },
+  {
+   "id": 3436855494,
+   "number": 45,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 717905
+  },
+  {
+   "id": 3457799634,
+   "number": 46,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 478641
+  },
+  {
+   "id": 3452837932,
+   "number": 47,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 456064
+  },
+  {
+   "id": 502043537,
+   "number": 48,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 986256
+  },
+  {
+   "id": 1951069525,
+   "number": 49,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 586720
+  },
+  {
+   "id": 3451531276,
+   "number": 50,
+   "pcm_wav_ok": true,
+   "sha256_ok": true,
+   "rvc_load_16k_ok": true,
+   "rvc_input_samples": 261201
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# 人声分离环境（Python 3.12）。版本为实验所用版本
+audio-separator==0.48.0
+onnxruntime==1.32.0
+torch==2.15.0
+numpy==2.5.5
+soundfile==0.14.0
+librosa==1.0.1
+scipy==1.18.1
+einops==0.8.2
+tqdm==4.70.1

@@ -1,0 +1,372 @@
+[
+ {
+  "number": 138,
+  "accepted": true,
+  "seconds": 29.6,
+  "vocal": "AI翻唱/歌单/vocals/138_爱错_刘大拿.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 18.481353759765625,
+   "VUV_error": 0.021966880702940183,
+   "convert_seconds": 0.7,
+   "SIM_tgt": 0.9346922636032104,
+   "SIM_src": 0.891592264175415
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 18.3737735748291,
+   "VUV_error": 0.022642784724569112,
+   "convert_seconds": 0.7,
+   "SIM_tgt": 0.9602062702178955,
+   "SIM_src": 0.8684778213500977
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 17.84642791748047,
+   "VUV_error": 0.024670496789455897,
+   "convert_seconds": 0.7,
+   "SIM_tgt": 0.9497734308242798,
+   "SIM_src": 0.8501386642456055
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 30.552181243896484,
+   "VUV_error": 0.11422777965528895,
+   "convert_seconds": 0.7,
+   "SIM_tgt": 0.9555298089981079,
+   "SIM_src": 0.8580019474029541
+  },
+  "source": {
+   "SIM_tgt": 0.8042906522750854
+  }
+ },
+ {
+  "number": 157,
+  "accepted": true,
+  "seconds": 34.56,
+  "vocal": "AI翻唱/歌单/vocals/157_起风了_冯沁苑(买辣椒也用券).wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 74.72917938232422,
+   "VUV_error": 0.05505650536076499,
+   "convert_seconds": 12.3,
+   "SIM_tgt": 0.9511743783950806,
+   "SIM_src": 0.8638228178024292
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 71.1104507446289,
+   "VUV_error": 0.05795421616922631,
+   "convert_seconds": 7.4,
+   "SIM_tgt": 0.9512379169464111,
+   "SIM_src": 0.8448752760887146
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 74.77740478515625,
+   "VUV_error": 0.06867574616053318,
+   "convert_seconds": 7.2,
+   "SIM_tgt": 0.956403911113739,
+   "SIM_src": 0.828396737575531
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 169.0653839111328,
+   "VUV_error": 0.14082874529121994,
+   "convert_seconds": 8.6,
+   "SIM_tgt": 0.941500723361969,
+   "SIM_src": 0.8709319829940796
+  },
+  "source": {
+   "SIM_tgt": 0.8111732006072998
+  }
+ },
+ {
+  "number": 18,
+  "accepted": true,
+  "seconds": 27.89199546485261,
+  "vocal": "AI翻唱/歌单/vocals/18_予你_队长.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 145.35256958007812,
+   "VUV_error": 0.03157517043415859,
+   "convert_seconds": 5.9,
+   "SIM_tgt": 0.9400684833526611,
+   "SIM_src": 0.7111648321151733
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 145.56459045410156,
+   "VUV_error": 0.033010405453893076,
+   "convert_seconds": 6.4,
+   "SIM_tgt": 0.948491632938385,
+   "SIM_src": 0.7367037534713745
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 145.07994079589844,
+   "VUV_error": 0.04915679942590599,
+   "convert_seconds": 6.4,
+   "SIM_tgt": 0.9511140584945679,
+   "SIM_src": 0.7244559526443481
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 370.84796142578125,
+   "VUV_error": 0.12199497667743094,
+   "convert_seconds": 7.9,
+   "SIM_tgt": 0.9542887210845947,
+   "SIM_src": 0.6714432835578918
+  },
+  "source": {
+   "SIM_tgt": 0.6262547969818115
+  }
+ },
+ {
+  "number": 104,
+  "accepted": true,
+  "seconds": 33.5,
+  "vocal": "AI翻唱/歌单/vocals/104_下一个天亮_KONI可妮.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 127.23365783691406,
+   "VUV_error": 0.033761577532118316,
+   "convert_seconds": 8.8,
+   "SIM_tgt": 0.9813083410263062,
+   "SIM_src": 0.8859522342681885
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 113.61714935302734,
+   "VUV_error": 0.03824320286824021,
+   "convert_seconds": 9.8,
+   "SIM_tgt": 0.9725749492645264,
+   "SIM_src": 0.898114800453186
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 124.03511047363281,
+   "VUV_error": 0.04840155363011652,
+   "convert_seconds": 9.9,
+   "SIM_tgt": 0.9811644554138184,
+   "SIM_src": 0.8827334642410278
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 311.2388610839844,
+   "VUV_error": 0.07174887892376682,
+   "convert_seconds": 10.6,
+   "SIM_tgt": 0.9661768674850464,
+   "SIM_src": 0.8469405174255371
+  },
+  "source": {
+   "SIM_tgt": 0.8678009510040283
+  }
+ },
+ {
+  "number": 189,
+  "accepted": true,
+  "seconds": 34.4,
+  "vocal": "AI翻唱/歌单/vocals/189_多幸运_文玖言.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 17.39995574951172,
+   "VUV_error": 0.028496656004652517,
+   "convert_seconds": 9.2,
+   "SIM_tgt": 0.9519040584564209,
+   "SIM_src": 0.9096964597702026
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 16.9356632232666,
+   "VUV_error": 0.028787438208781622,
+   "convert_seconds": 9.7,
+   "SIM_tgt": 0.9560052156448364,
+   "SIM_src": 0.8869972825050354
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 16.931427001953125,
+   "VUV_error": 0.030822913637685374,
+   "convert_seconds": 8.3,
+   "SIM_tgt": 0.9655109643936157,
+   "SIM_src": 0.8797098398208618
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 38.96592330932617,
+   "VUV_error": 0.07385867984879325,
+   "convert_seconds": 11.8,
+   "SIM_tgt": 0.9550398588180542,
+   "SIM_src": 0.8840672373771667
+  },
+  "source": {
+   "SIM_tgt": 0.8734332919120789
+  }
+ },
+ {
+  "number": 84,
+  "accepted": false,
+  "seconds": 32.7,
+  "vocal": "AI翻唱/歌单/vocals/84_陪你去流浪_荣深.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 54.32780456542969,
+   "VUV_error": 0.030303030303030304,
+   "convert_seconds": 9.5,
+   "SIM_tgt": 0.9636045694351196,
+   "SIM_src": 0.750191330909729
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 58.29630661010742,
+   "VUV_error": 0.028160391796755432,
+   "convert_seconds": 11.6,
+   "SIM_tgt": 0.9663625359535217,
+   "SIM_src": 0.7542530298233032
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 55.97090148925781,
+   "VUV_error": 0.0416284052647689,
+   "convert_seconds": 13.5,
+   "SIM_tgt": 0.9696261286735535,
+   "SIM_src": 0.7463686466217041
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 132.04147338867188,
+   "VUV_error": 0.0970309152127334,
+   "convert_seconds": 14.9,
+   "SIM_tgt": 0.962295413017273,
+   "SIM_src": 0.7658681869506836
+  },
+  "source": {
+   "SIM_tgt": 0.682578980922699
+  }
+ },
+ {
+  "number": 170,
+  "accepted": false,
+  "seconds": 29.36,
+  "vocal": "AI翻唱/歌单/vocals/170_千千阙歌_陈慧娴.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 57.60976791381836,
+   "VUV_error": 0.03818615751789976,
+   "convert_seconds": 9.0,
+   "SIM_tgt": 0.9650598764419556,
+   "SIM_src": 0.8337502479553223
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 59.67494201660156,
+   "VUV_error": 0.04023184452778725,
+   "convert_seconds": 8.8,
+   "SIM_tgt": 0.9698262810707092,
+   "SIM_src": 0.8278912901878357
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 60.82918930053711,
+   "VUV_error": 0.03818615751789976,
+   "convert_seconds": 7.8,
+   "SIM_tgt": 0.9812371730804443,
+   "SIM_src": 0.8139359951019287
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 175.31961059570312,
+   "VUV_error": 0.1141396933560477,
+   "convert_seconds": 24.6,
+   "SIM_tgt": 0.9584967494010925,
+   "SIM_src": 0.7721846103668213
+  },
+  "source": {
+   "SIM_tgt": 0.7874742746353149
+  }
+ },
+ {
+  "number": 181,
+  "accepted": false,
+  "seconds": 33.92501133786848,
+  "vocal": "AI翻唱/歌单/vocals/181_梦回还_松鼠Eunice.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 27.520458221435547,
+   "VUV_error": 0.045414332055440876,
+   "convert_seconds": 9.2,
+   "SIM_tgt": 0.967807412147522,
+   "SIM_src": 0.8492063879966736
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 26.053192138671875,
+   "VUV_error": 0.049837805956944856,
+   "convert_seconds": 11.1,
+   "SIM_tgt": 0.9661239385604858,
+   "SIM_src": 0.8444330096244812
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 26.46844482421875,
+   "VUV_error": 0.05485107637864937,
+   "convert_seconds": 15.4,
+   "SIM_tgt": 0.9717045426368713,
+   "SIM_src": 0.8406470417976379
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 43.07876968383789,
+   "VUV_error": 0.06517251548215866,
+   "convert_seconds": 12.9,
+   "SIM_tgt": 0.9493474364280701,
+   "SIM_src": 0.8188261985778809
+  },
+  "source": {
+   "SIM_tgt": 0.8857535719871521
+  }
+ },
+ {
+  "number": 68,
+  "accepted": false,
+  "seconds": 12.36,
+  "vocal": "AI翻唱/歌单/vocals/68_忐忑_龚琳娜.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 26.622468948364258,
+   "VUV_error": 0.008906882591093117,
+   "convert_seconds": 5.2,
+   "SIM_tgt": 0.9216878414154053,
+   "SIM_src": 0.7245272397994995
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 31.595901489257812,
+   "VUV_error": 0.010526315789473684,
+   "convert_seconds": 4.6,
+   "SIM_tgt": 0.9537143111228943,
+   "SIM_src": 0.7058408856391907
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 32.15272903442383,
+   "VUV_error": 0.0072874493927125505,
+   "convert_seconds": 4.0,
+   "SIM_tgt": 0.9600075483322144,
+   "SIM_src": 0.684217095375061
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 551.2008056640625,
+   "VUV_error": 0.1708502024291498,
+   "convert_seconds": 8.1,
+   "SIM_tgt": 0.947067141532898,
+   "SIM_src": 0.697762668132782
+  },
+  "source": {
+   "SIM_tgt": 0.6678778529167175
+  }
+ },
+ {
+  "number": 93,
+  "accepted": false,
+  "seconds": 31.68,
+  "vocal": "AI翻唱/歌单/vocals/93_星星不说话_秦牛正威, 吴岱林.wav",
+  "alpha=0.0": {
+   "F0_RMSE_cents": 71.729248046875,
+   "VUV_error": 0.03283864856330913,
+   "convert_seconds": 15.3,
+   "SIM_tgt": 0.9398398399353027,
+   "SIM_src": 0.6927896738052368
+  },
+  "alpha=0.5": {
+   "F0_RMSE_cents": 71.61193084716797,
+   "VUV_error": 0.03441742974423745,
+   "convert_seconds": 16.5,
+   "SIM_tgt": 0.9536085724830627,
+   "SIM_src": 0.6760692596435547
+  },
+  "alpha=1.0": {
+   "F0_RMSE_cents": 71.87369537353516,
+   "VUV_error": 0.040416798231765076,
+   "convert_seconds": 11.9,
+   "SIM_tgt": 0.9614080190658569,
+   "SIM_src": 0.6255636215209961
+  },
+  "no-separation (alpha=0.5)": {
+   "F0_RMSE_cents": 198.7808380126953,
+   "VUV_error": 0.07298578199052133,
+   "convert_seconds": 23.5,
+   "SIM_tgt": 0.9554692506790161,
+   "SIM_src": 0.6333608627319336
+  },
+  "source": {
+   "SIM_tgt": 0.6179846525192261
+  }
+ }
+]

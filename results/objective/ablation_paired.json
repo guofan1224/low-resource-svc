@@ -1,0 +1,26 @@
+{
+ "SIM_tgt alpha1.0>alpha0.0": {
+  "count_of_10": 9,
+  "sign_test_p_two_sided": 0.0215
+ },
+ "SIM_src alpha1.0<alpha0.0": {
+  "count_of_10": 9,
+  "sign_test_p_two_sided": 0.0215
+ },
+ "SIM_tgt alpha0.5>alpha0.0": {
+  "count_of_10": 8,
+  "sign_test_p_two_sided": 0.1094
+ },
+ "F0_RMSE no-sep>sep": {
+  "count_of_10": 10,
+  "sign_test_p_two_sided": 0.002
+ },
+ "VUV no-sep>sep": {
+  "count_of_10": 10,
+  "sign_test_p_two_sided": 0.002
+ },
+ "SIM_tgt converted>source": {
+  "count_of_10": 10,
+  "sign_test_p_two_sided": 0.002
+ }
+}

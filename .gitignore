@@ -1,0 +1,22 @@
+# 环境与缓存
+.venv/
+.venv-separation/
+engine/.venv/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+# 模型权重（见 models/README.md）
+*.pth
+*.index
+*.onnx
+*.pt
+*.bin
+# 音频与运行时工作区（有版权 / 体积大）
+AI翻唱/*
+!AI翻唱/README.md
+training/runs/
+*.wav
+*.mp3
+*.flac
+*.m4a

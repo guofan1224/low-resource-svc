@@ -1,0 +1,320 @@
+{
+ "collected_at": "2026-11-16T23:05:58.199269+08:00",
+ "source_chart": "网易云音乐热歌榜、网易云音乐飙升榜",
+ "chart_date": "2026-11-16",
+ "proxy": "http://127.0.0.1:7890",
+ "original_count": 54,
+ "clip_count": 50,
+ "clip_total_seconds": 1772.702,
+ "clip_total_bytes": 42628194,
+ "clip_min_seconds": 16.325,
+ "clip_max_seconds": 68.73,
+ "codec": "MP3",
+ "bitrate": 192000,
+ "sample_rate": 44100,
+ "timing_source": "NetEase /api/song/chorus, same recording ID as downloaded audio",
+ "audio_validation": "50/50 complete decodes, duration, hash, uniqueness and level checks passed",
+ "human_listened": false,
+ "audio_levels": [
+  {
+   "id": 1973665667,
+   "rms_dbfs": -8.23,
+   "peak": 1.33741,
+   "decoded_seconds": 47.94
+  },
+  {
+   "id": 1842728629,
+   "rms_dbfs": -12.17,
+   "peak": 1.11527,
+   "decoded_seconds": 28.964
+  },
+  {
+   "id": 3342319503,
+   "rms_dbfs": -6.81,
+   "peak": 1.43614,
+   "decoded_seconds": 22.36
+  },
+  {
+   "id": 3448039922,
+   "rms_dbfs": -10.07,
+   "peak": 1.47933,
+   "decoded_seconds": 23.524
+  },
+  {
+   "id": 1303464858,
+   "rms_dbfs": -14.6,
+   "peak": 0.98393,
+   "decoded_seconds": 52.09
+  },
+  {
+   "id": 1851652156,
+   "rms_dbfs": -4.24,
+   "peak": 1.48078,
+   "decoded_seconds": 21.226
+  },
+  {
+   "id": 1918576268,
+   "rms_dbfs": -9.75,
+   "peak": 1.30385,
+   "decoded_seconds": 31.348
+  },
+  {
+   "id": 1391891631,
+   "rms_dbfs": -9.36,
+   "peak": 1.39748,
+   "decoded_seconds": 31.481
+  },
+  {
+   "id": 1827600686,
+   "rms_dbfs": -5.89,
+   "peak": 1.38798,
+   "decoded_seconds": 24.179
+  },
+  {
+   "id": 3458269805,
+   "rms_dbfs": -9.75,
+   "peak": 1.32429,
+   "decoded_seconds": 22.43
+  },
+  {
+   "id": 2018733994,
+   "rms_dbfs": -8.0,
+   "peak": 1.34382,
+   "decoded_seconds": 30.43
+  },
+  {
+   "id": 2163210456,
+   "rms_dbfs": -6.66,
+   "peak": 1.43793,
+   "decoded_seconds": 56.684
+  },
+  {
+   "id": 3448738711,
+   "rms_dbfs": -6.43,
+   "peak": 1.34948,
+   "decoded_seconds": 24.203
+  },
+  {
+   "id": 1403318151,
+   "rms_dbfs": -7.61,
+   "peak": 1.33281,
+   "decoded_seconds": 24.308
+  },
+  {
+   "id": 1359356908,
+   "rms_dbfs": -12.4,
+   "peak": 1.35057,
+   "decoded_seconds": 34.655
+  },
+  {
+   "id": 1927693793,
+   "rms_dbfs": -6.65,
+   "peak": 1.52113,
+   "decoded_seconds": 30.599
+  },
+  {
+   "id": 2078101758,
+   "rms_dbfs": -12.78,
+   "peak": 1.34999,
+   "decoded_seconds": 53.879
+  },
+  {
+   "id": 1895330088,
+   "rms_dbfs": -10.74,
+   "peak": 1.34611,
+   "decoded_seconds": 27.962
+  },
+  {
+   "id": 1398283847,
+   "rms_dbfs": -13.01,
+   "peak": 1.25702,
+   "decoded_seconds": 68.73
+  },
+  {
+   "id": 3453962065,
+   "rms_dbfs": -10.72,
+   "peak": 1.36677,
+   "decoded_seconds": 29.968
+  },
+  {
+   "id": 3397415408,
+   "rms_dbfs": -7.4,
+   "peak": 1.37518,
+   "decoded_seconds": 21.927
+  },
+  {
+   "id": 1926623288,
+   "rms_dbfs": -11.38,
+   "peak": 1.29234,
+   "decoded_seconds": 59.37
+  },
+  {
+   "id": 1406649619,
+   "rms_dbfs": -8.04,
+   "peak": 1.27613,
+   "decoded_seconds": 33.982
+  },
+  {
+   "id": 1406083061,
+   "rms_dbfs": -15.15,
+   "peak": 0.9687,
+   "decoded_seconds": 55.073
+  },
+  {
+   "id": 488249475,
+   "rms_dbfs": -8.36,
+   "peak": 1.34893,
+   "decoded_seconds": 33.009
+  },
+  {
+   "id": 3440961675,
+   "rms_dbfs": -15.42,
+   "peak": 0.93975,
+   "decoded_seconds": 23.679
+  },
+  {
+   "id": 306675,
+   "rms_dbfs": -6.77,
+   "peak": 1.48238,
+   "decoded_seconds": 58.93
+  },
+  {
+   "id": 3453304463,
+   "rms_dbfs": -11.2,
+   "peak": 1.31128,
+   "decoded_seconds": 56.653
+  },
+  {
+   "id": 2040015902,
+   "rms_dbfs": -7.25,
+   "peak": 1.42353,
+   "decoded_seconds": 22.85
+  },
+  {
+   "id": 2166584564,
+   "rms_dbfs": -8.96,
+   "peak": 1.32111,
+   "decoded_seconds": 55.686
+  },
+  {
+   "id": 1399112638,
+   "rms_dbfs": -8.14,
+   "peak": 1.36097,
+   "decoded_seconds": 35.19
+  },
+  {
+   "id": 2647831829,
+   "rms_dbfs": -9.72,
+   "peak": 1.43852,
+   "decoded_seconds": 26.131
+  },
+  {
+   "id": 1443838552,
+   "rms_dbfs": -8.1,
+   "peak": 1.60871,
+   "decoded_seconds": 42.06
+  },
+  {
+   "id": 420401511,
+   "rms_dbfs": -8.98,
+   "peak": 1.35235,
+   "decoded_seconds": 25.155
+  },
+  {
+   "id": 3455079379,
+   "rms_dbfs": -6.94,
+   "peak": 1.37716,
+   "decoded_seconds": 43.93
+  },
+  {
+   "id": 1806634682,
+   "rms_dbfs": -9.28,
+   "peak": 1.4248,
+   "decoded_seconds": 44.415
+  },
+  {
+   "id": 465921195,
+   "rms_dbfs": -9.69,
+   "peak": 1.43188,
+   "decoded_seconds": 30.881
+  },
+  {
+   "id": 2640844059,
+   "rms_dbfs": -8.61,
+   "peak": 1.31475,
+   "decoded_seconds": 28.0
+  },
+  {
+   "id": 26387325,
+   "rms_dbfs": -7.11,
+   "peak": 1.3896,
+   "decoded_seconds": 28.331
+  },
+  {
+   "id": 1964850580,
+   "rms_dbfs": -7.66,
+   "peak": 1.49525,
+   "decoded_seconds": 30.054
+  },
+  {
+   "id": 1457113272,
+   "rms_dbfs": -8.48,
+   "peak": 1.37332,
+   "decoded_seconds": 28.93
+  },
+  {
+   "id": 3445520471,
+   "rms_dbfs": -6.82,
+   "peak": 1.33506,
+   "decoded_seconds": 29.875
+  },
+  {
+   "id": 1940109458,
+   "rms_dbfs": -10.47,
+   "peak": 1.23943,
+   "decoded_seconds": 30.88
+  },
+  {
+   "id": 2032201541,
+   "rms_dbfs": -5.61,
+   "peak": 1.44669,
+   "decoded_seconds": 22.827
+  },
+  {
+   "id": 3436855494,
+   "rms_dbfs": -7.59,
+   "peak": 1.36534,
+   "decoded_seconds": 44.869
+  },
+  {
+   "id": 3457799634,
+   "rms_dbfs": -8.12,
+   "peak": 1.4001,
+   "decoded_seconds": 29.915
+  },
+  {
+   "id": 3452837932,
+   "rms_dbfs": -9.54,
+   "peak": 1.35642,
+   "decoded_seconds": 28.504
+  },
+  {
+   "id": 502043537,
+   "rms_dbfs": -11.14,
+   "peak": 1.31726,
+   "decoded_seconds": 61.641
+  },
+  {
+   "id": 1951069525,
+   "rms_dbfs": -7.64,
+   "peak": 1.36004,
+   "decoded_seconds": 36.67
+  },
+  {
+   "id": 3451531276,
+   "rms_dbfs": -5.49,
+   "peak": 1.4444,
+   "decoded_seconds": 16.325
+  }
+ ]
+}

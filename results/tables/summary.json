@@ -1,0 +1,535 @@
+{
+  "collection": {
+    "songs_collected": 194,
+    "songs_converted": 189,
+    "not_converted_numbers": [
+      109,
+      129,
+      134,
+      135,
+      136
+    ],
+    "sources": {
+      "网易云音乐热歌榜": 49,
+      "网易云音乐飙升榜": 1,
+      "观众点歌": 134,
+      "网易云音乐抖音排行榜": 10
+    },
+    "original_seconds": {
+      "n": 194,
+      "mean": 231.37,
+      "std": 45.37,
+      "min": 94.2,
+      "p25": 205.17,
+      "median": 230.81,
+      "p75": 261.55,
+      "max": 381.0,
+      "sum": 44885.01
+    },
+    "chorus_method": {
+      "NetEase chorus annotation snapped to whole lyric lines": 176,
+      "Manually chosen chorus with timestamped lyric boundaries": 7,
+      "pychorus only (manual: pychorus forced)": 2,
+      "manual override (副歌切点-2026-11-30)": 6,
+      "manual override (metadata/chorus-overrides.json)": 3
+    },
+    "chorus_snap_adjusted": 149,
+    "chorus_with_platform_annotation": 183,
+    "snap_start_shift_seconds": {
+      "n": 176,
+      "mean": 0.67,
+      "std": 0.97,
+      "min": 0.0,
+      "p25": 0.15,
+      "median": 0.31,
+      "p75": 0.68,
+      "max": 5.93,
+      "sum": 117.83
+    },
+    "snap_end_shift_seconds": {
+      "n": 176,
+      "mean": 3.32,
+      "std": 2.89,
+      "min": 0.0,
+      "p25": 0.57,
+      "median": 2.74,
+      "p75": 5.82,
+      "max": 9.74,
+      "sum": 584.95
+    },
+    "snap_note_kinds": {
+      "end moved forward": 118,
+      "start moved back": 29,
+      "start moved forward": 7,
+      "end moved back": 4
+    }
+  },
+  "separation": {
+    "clips": 189,
+    "devices": {
+      "cpu": 189
+    },
+    "vocal_seconds": {
+      "n": 189,
+      "mean": 34.23,
+      "std": 10.15,
+      "min": 12.36,
+      "p25": 27.7,
+      "median": 32.24,
+      "p75": 39.8,
+      "max": 67.89,
+      "sum": 6470.0
+    },
+    "processing_seconds": {
+      "n": 189,
+      "mean": 31.16,
+      "std": 7.36,
+      "min": 15.59,
+      "p25": 25.86,
+      "median": 30.82,
+      "p75": 36.85,
+      "max": 49.65,
+      "sum": 5889.64
+    },
+    "rtf_vs_clip": {
+      "n": 189,
+      "mean": 0.866,
+      "std": 0.152,
+      "min": 0.648,
+      "p25": 0.764,
+      "median": 0.827,
+      "p75": 0.926,
+      "max": 1.567,
+      "sum": 163.68
+    },
+    "tail_trimmed_clips": 116,
+    "tail_trimmed_seconds": {
+      "n": 116,
+      "mean": 4.23,
+      "std": 2.63,
+      "min": 0.38,
+      "p25": 1.92,
+      "median": 4.07,
+      "p75": 6.24,
+      "max": 11.05,
+      "sum": 490.64
+    },
+    "start_shifted_clips": 72,
+    "start_shift_seconds": {
+      "n": 72,
+      "mean": 0.113,
+      "std": 0.208,
+      "min": -0.46,
+      "p25": -0.05,
+      "median": 0.24,
+      "p75": 0.24,
+      "max": 0.28,
+      "sum": 8.16
+    },
+    "edge_singing_flags": 71,
+    "vocal_rms_dbfs": {
+      "n": 189,
+      "mean": -18.14,
+      "std": 2.87,
+      "min": -26.69,
+      "p25": -19.65,
+      "median": -17.5,
+      "p75": -16.13,
+      "max": -13.2,
+      "sum": -3429.26
+    },
+    "format_ok": 189
+  },
+  "conversion": {
+    "clips": 189,
+    "devices": {
+      "mps": 189
+    },
+    "parameters": {
+      "pitch": 0,
+      "f0_method": "rmvpe",
+      "index_rate": 0.5,
+      "volume_envelope": 1.0,
+      "protect": 0.33,
+      "embedder_model": "contentvec",
+      "inference_engine": "torch",
+      "sid": 0
+    },
+    "same_signature": true,
+    "source_seconds": {
+      "n": 189,
+      "mean": 34.23,
+      "std": 10.15,
+      "min": 12.36,
+      "p25": 27.7,
+      "median": 32.24,
+      "p75": 39.8,
+      "max": 67.89,
+      "sum": 6470.0
+    },
+    "conversion_seconds": {
+      "n": 189,
+      "mean": 21.37,
+      "std": 12.63,
+      "min": 5.34,
+      "p25": 12.42,
+      "median": 17.32,
+      "p75": 27.8,
+      "max": 93.39,
+      "sum": 4038.62
+    },
+    "total_processing_seconds": {
+      "n": 189,
+      "mean": 21.94,
+      "std": 12.69,
+      "min": 5.67,
+      "p25": 12.9,
+      "median": 17.98,
+      "p75": 28.33,
+      "max": 93.97,
+      "sum": 4147.02
+    },
+    "rtf": {
+      "n": 189,
+      "mean": 0.643,
+      "std": 0.371,
+      "min": 0.209,
+      "p25": 0.379,
+      "median": 0.547,
+      "p75": 0.834,
+      "max": 2.438,
+      "sum": 121.472
+    },
+    "speedup_x": 1.6,
+    "raw_minus_padded_input_ms": {
+      "n": 189,
+      "mean": -41.98,
+      "std": 15.18,
+      "min": -80.0,
+      "p25": -50.0,
+      "median": -40.0,
+      "p75": -30.0,
+      "max": -10.0,
+      "sum": -7933.99
+    },
+    "output_minus_input_ms": {
+      "n": 189,
+      "mean": 0.0,
+      "std": 0.002,
+      "min": -0.011,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "max": 0.009,
+      "sum": 0.009
+    },
+    "clips_needing_padding": 0,
+    "peak_gain_applied": 0,
+    "output_rms_dbfs": {
+      "n": 189,
+      "mean": -19.62,
+      "std": 1.48,
+      "min": -24.98,
+      "p25": -20.49,
+      "median": -19.37,
+      "p75": -18.6,
+      "max": -16.5,
+      "sum": -3708.08
+    },
+    "decode_ok": 189,
+    "output_sample_rate": {
+      "40000": 189
+    }
+  },
+  "backing": {
+    "clips": 106,
+    "residual_db": {
+      "n": 106,
+      "mean": -85.1,
+      "std": 2.0,
+      "min": -89.5,
+      "p25": -86.4,
+      "median": -85.5,
+      "p75": -84.0,
+      "max": -80.3,
+      "sum": -9022.4
+    },
+    "below_minus_40": 106,
+    "below_minus_80": 106,
+    "vocal_minus_backing_lu": {
+      "n": 106,
+      "mean": -2.03,
+      "std": 2.92,
+      "min": -9.23,
+      "p25": -3.79,
+      "median": -2.24,
+      "p75": -0.24,
+      "max": 6.92,
+      "sum": -215.09
+    },
+    "processing_seconds": {
+      "n": 106,
+      "mean": 32.03,
+      "std": 7.78,
+      "min": 18.17,
+      "p25": 28.0,
+      "median": 30.89,
+      "p75": 34.62,
+      "max": 55.77,
+      "sum": 3395.48
+    }
+  },
+  "loudness": {
+    "songs": 100,
+    "target_lufs": -18.0,
+    "source_lufs": {
+      "n": 100,
+      "mean": -19.26,
+      "std": 1.48,
+      "min": -23.39,
+      "p25": -20.27,
+      "median": -19.09,
+      "p75": -18.24,
+      "max": -16.1,
+      "sum": -1926.27
+    },
+    "normalized_lufs": {
+      "n": 100,
+      "mean": -18.15,
+      "std": 0.14,
+      "min": -18.5,
+      "p25": -18.2,
+      "median": -18.1,
+      "p75": -18.1,
+      "max": -17.9,
+      "sum": -1815.2
+    },
+    "abs_error_lu": {
+      "n": 100,
+      "mean": 0.16,
+      "std": 0.13,
+      "min": 0.0,
+      "p25": 0.1,
+      "median": 0.1,
+      "p75": 0.2,
+      "max": 0.5,
+      "sum": 15.6
+    },
+    "true_peak_dbtp": {
+      "n": 100,
+      "mean": -4.08,
+      "std": 1.01,
+      "min": -6.8,
+      "p25": -4.7,
+      "median": -4.0,
+      "p75": -3.4,
+      "max": -1.8,
+      "sum": -408.2
+    },
+    "with_backing": 100
+  },
+  "review": {
+    "per_batch": [
+      {
+        "batch": "R1",
+        "desc": "热门榜单（未筛选）",
+        "numbers": "1-50",
+        "collected": "2026-11-16",
+        "reviewed": 50,
+        "passed": 28,
+        "rejected": 22,
+        "pass_rate": 0.56,
+        "wilson95": [
+          0.423,
+          0.688
+        ]
+      },
+      {
+        "batch": "R2",
+        "desc": "用户请求（未筛选）",
+        "numbers": "51-100",
+        "collected": "2026-11-18",
+        "reviewed": 50,
+        "passed": 17,
+        "rejected": 33,
+        "pass_rate": 0.34,
+        "wilson95": [
+          0.224,
+          0.478
+        ]
+      },
+      {
+        "batch": "R3",
+        "desc": "用户请求+经典曲目（规则筛选）",
+        "numbers": "101-136",
+        "collected": "2026-11-21",
+        "reviewed": 31,
+        "passed": 21,
+        "rejected": 10,
+        "pass_rate": 0.677,
+        "wilson95": [
+          0.501,
+          0.814
+        ]
+      },
+      {
+        "batch": "R4",
+        "desc": "用户请求+风格相似推荐",
+        "numbers": "137-173",
+        "collected": "2026-11-30",
+        "reviewed": 37,
+        "passed": 19,
+        "rejected": 18,
+        "pass_rate": 0.514,
+        "wilson95": [
+          0.359,
+          0.666
+        ]
+      },
+      {
+        "batch": "R5",
+        "desc": "用户请求（完整筛选规范）",
+        "numbers": "174-194",
+        "collected": "2026-12-08",
+        "reviewed": 21,
+        "passed": 15,
+        "rejected": 6,
+        "pass_rate": 0.714,
+        "wilson95": [
+          0.5,
+          0.862
+        ]
+      }
+    ],
+    "reviewed": 189,
+    "passed": 100,
+    "pass_rate": 0.529,
+    "rejected_in_rereview_2026_11_20": 16,
+    "library_songs": 100,
+    "wilson95_overall": [
+      0.458,
+      0.599
+    ],
+    "tests": {
+      "chi2_rounds_vs_verdict": {
+        "chi2": 13.03,
+        "df": 4,
+        "p": 0.0111
+      },
+      "fisher_R2_vs_R5_p": 0.0081,
+      "fisher_R2_vs_R3_p": 0.0056,
+      "fisher_R2_vs_R3R5_p": 0.00068
+    },
+    "by_verdict": {
+      "passed": {
+        "n": 100,
+        "source_seconds_median": 32.43,
+        "output_rms_dbfs_median": -19.17
+      },
+      "rejected": {
+        "n": 89,
+        "source_seconds_median": 31.42,
+        "output_rms_dbfs_median": -19.62
+      }
+    }
+  },
+  "model": {
+    "source": "Read from the released .pth checkpoint and .index file (models/dafeiyu-v2-a100-40k_30e_2490s) on 2026-12-20",
+    "checkpoint": {
+      "model_name": "dafeiyu-v2-a100-40k",
+      "epoch": 30,
+      "step": 2490,
+      "sr": 40000,
+      "f0": true,
+      "version": "v2",
+      "creation_date": "2026-11-16T13:58:28.867624",
+      "dataset_length": "00:45:01",
+      "embedder_model": "contentvec",
+      "vocoder": "HiFi-GAN",
+      "speakers_id": 1,
+      "model_hash": "8e781a9e75585954b4efeb8dd09c4dd5adea21cee8f35dd178e6019c56cadfe5"
+    },
+    "synthesizer_config": {
+      "spec_channels": 1025,
+      "segment_size": 32,
+      "inter_channels": 192,
+      "hidden_channels": 192,
+      "filter_channels": 768,
+      "n_heads": 2,
+      "n_layers": 6,
+      "kernel_size": 3,
+      "p_dropout": 0,
+      "resblock": "1",
+      "resblock_kernel_sizes": [
+        3,
+        7,
+        11
+      ],
+      "resblock_dilation_sizes": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "upsample_rates": [
+        10,
+        10,
+        2,
+        2
+      ],
+      "upsample_initial_channel": 512,
+      "upsample_kernel_sizes": [
+        16,
+        16,
+        4,
+        4
+      ],
+      "spk_embed_dim": 1,
+      "gin_channels": 256,
+      "sr": 40000
+    },
+    "generator_parameters": {
+      "total": 27509698,
+      "by_module": {
+        "enc_p": 6503232,
+        "dec": 14490882,
+        "flow": 6515328,
+        "emb_g": 256
+      },
+      "module_meaning": {
+        "enc_p": "prior/content encoder (TextEncoder: 768-d ContentVec features + pitch embedding -> 6-layer relative-position Transformer)",
+        "flow": "normalizing flow (residual coupling blocks)",
+        "dec": "NSF-HiFi-GAN decoder (vocoder)",
+        "emb_g": "speaker embedding (1 speaker x 256)"
+      },
+      "stored_dtype": "torch.float16"
+    },
+    "steps_per_epoch": 83.0,
+    "index": {
+      "type": "IndexIVFFlat",
+      "factory": "IVF3512,Flat",
+      "ntotal": 137002,
+      "dim": 768,
+      "frame_seconds_equivalent": 2740.04,
+      "note": "ContentVec frame hop = 320 samples @16 kHz = 20 ms; nlist = min(16*sqrt(N), N//39) per Applio extract_index.py"
+    },
+    "not_recorded": [
+      "batch_size",
+      "f0 method used during feature extraction",
+      "preprocess cut mode / chunk length",
+      "pretrained G/D files",
+      "training loss curves (TensorBoard logs were on the A100 machine)"
+    ]
+  }
+}

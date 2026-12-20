@@ -1,0 +1,99 @@
+{
+  "source": "Read from the released .pth checkpoint and .index file (models/dafeiyu-v2-a100-40k_30e_2490s) on 2026-12-20",
+  "checkpoint": {
+    "model_name": "dafeiyu-v2-a100-40k",
+    "epoch": 30,
+    "step": 2490,
+    "sr": 40000,
+    "f0": true,
+    "version": "v2",
+    "creation_date": "2026-11-16T13:58:28.867624",
+    "dataset_length": "00:45:01",
+    "embedder_model": "contentvec",
+    "vocoder": "HiFi-GAN",
+    "speakers_id": 1,
+    "model_hash": "8e781a9e75585954b4efeb8dd09c4dd5adea21cee8f35dd178e6019c56cadfe5"
+  },
+  "synthesizer_config": {
+    "spec_channels": 1025,
+    "segment_size": 32,
+    "inter_channels": 192,
+    "hidden_channels": 192,
+    "filter_channels": 768,
+    "n_heads": 2,
+    "n_layers": 6,
+    "kernel_size": 3,
+    "p_dropout": 0,
+    "resblock": "1",
+    "resblock_kernel_sizes": [
+      3,
+      7,
+      11
+    ],
+    "resblock_dilation_sizes": [
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "upsample_rates": [
+      10,
+      10,
+      2,
+      2
+    ],
+    "upsample_initial_channel": 512,
+    "upsample_kernel_sizes": [
+      16,
+      16,
+      4,
+      4
+    ],
+    "spk_embed_dim": 1,
+    "gin_channels": 256,
+    "sr": 40000
+  },
+  "generator_parameters": {
+    "total": 27509698,
+    "by_module": {
+      "enc_p": 6503232,
+      "dec": 14490882,
+      "flow": 6515328,
+      "emb_g": 256
+    },
+    "module_meaning": {
+      "enc_p": "prior/content encoder (TextEncoder: 768-d ContentVec features + pitch embedding -> 6-layer relative-position Transformer)",
+      "flow": "normalizing flow (residual coupling blocks)",
+      "dec": "NSF-HiFi-GAN decoder (vocoder)",
+      "emb_g": "speaker embedding (1 speaker x 256)"
+    },
+    "stored_dtype": "torch.float16"
+  },
+  "steps_per_epoch": 83.0,
+  "index": {
+    "type": "IndexIVFFlat",
+    "factory": "IVF3512,Flat",
+    "ntotal": 137002,
+    "dim": 768,
+    "frame_seconds_equivalent": 2740.04,
+    "note": "ContentVec frame hop = 320 samples @16 kHz = 20 ms; nlist = min(16*sqrt(N), N//39) per Applio extract_index.py"
+  },
+  "not_recorded": [
+    "batch_size",
+    "f0 method used during feature extraction",
+    "preprocess cut mode / chunk length",
+    "pretrained G/D files",
+    "training loss curves (TensorBoard logs were on the A100 machine)"
+  ]
+}

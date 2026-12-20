@@ -1,0 +1,230 @@
+{"stage": "ablation", "number": 138, "setting": "alpha=0.0", "F0_RMSE_cents": 18.481353759765625, "VUV_error": 0.021966880702940183, "convert_seconds": 0.7}
+{"stage": "ablation", "number": 138, "setting": "alpha=0.5", "F0_RMSE_cents": 18.3737735748291, "VUV_error": 0.022642784724569112, "convert_seconds": 0.7}
+{"stage": "ablation", "number": 138, "setting": "alpha=1.0", "F0_RMSE_cents": 17.84642791748047, "VUV_error": 0.024670496789455897, "convert_seconds": 0.7}
+{"stage": "ablation", "number": 138, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 30.552181243896484, "VUV_error": 0.11422777965528895, "convert_seconds": 0.7}
+{"stage": "ablation", "number": 157, "setting": "alpha=0.0", "F0_RMSE_cents": 74.72917938232422, "VUV_error": 0.05505650536076499, "convert_seconds": 12.3}
+{"stage": "ablation", "number": 157, "setting": "alpha=0.5", "F0_RMSE_cents": 71.1104507446289, "VUV_error": 0.05795421616922631, "convert_seconds": 7.4}
+{"stage": "ablation", "number": 157, "setting": "alpha=1.0", "F0_RMSE_cents": 74.77740478515625, "VUV_error": 0.06867574616053318, "convert_seconds": 7.2}
+{"stage": "ablation", "number": 157, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 169.0653839111328, "VUV_error": 0.14082874529121994, "convert_seconds": 8.6}
+{"stage": "ablation", "number": 18, "setting": "alpha=0.0", "F0_RMSE_cents": 145.35256958007812, "VUV_error": 0.03157517043415859, "convert_seconds": 5.9}
+{"stage": "ablation", "number": 18, "setting": "alpha=0.5", "F0_RMSE_cents": 145.56459045410156, "VUV_error": 0.033010405453893076, "convert_seconds": 6.4}
+{"stage": "ablation", "number": 18, "setting": "alpha=1.0", "F0_RMSE_cents": 145.07994079589844, "VUV_error": 0.04915679942590599, "convert_seconds": 6.4}
+{"stage": "ablation", "number": 18, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 370.84796142578125, "VUV_error": 0.12199497667743094, "convert_seconds": 7.9}
+{"stage": "ablation", "number": 104, "setting": "alpha=0.0", "F0_RMSE_cents": 127.23365783691406, "VUV_error": 0.033761577532118316, "convert_seconds": 8.8}
+{"stage": "ablation", "number": 104, "setting": "alpha=0.5", "F0_RMSE_cents": 113.61714935302734, "VUV_error": 0.03824320286824021, "convert_seconds": 9.8}
+{"stage": "ablation", "number": 104, "setting": "alpha=1.0", "F0_RMSE_cents": 124.03511047363281, "VUV_error": 0.04840155363011652, "convert_seconds": 9.9}
+{"stage": "ablation", "number": 104, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 311.2388610839844, "VUV_error": 0.07174887892376682, "convert_seconds": 10.6}
+{"stage": "ablation", "number": 189, "setting": "alpha=0.0", "F0_RMSE_cents": 17.39995574951172, "VUV_error": 0.028496656004652517, "convert_seconds": 9.2}
+{"stage": "ablation", "number": 189, "setting": "alpha=0.5", "F0_RMSE_cents": 16.9356632232666, "VUV_error": 0.028787438208781622, "convert_seconds": 9.7}
+{"stage": "ablation", "number": 189, "setting": "alpha=1.0", "F0_RMSE_cents": 16.931427001953125, "VUV_error": 0.030822913637685374, "convert_seconds": 8.3}
+{"stage": "ablation", "number": 189, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 38.96592330932617, "VUV_error": 0.07385867984879325, "convert_seconds": 11.8}
+{"stage": "ablation", "number": 84, "setting": "alpha=0.0", "F0_RMSE_cents": 54.32780456542969, "VUV_error": 0.030303030303030304, "convert_seconds": 9.5}
+{"stage": "ablation", "number": 84, "setting": "alpha=0.5", "F0_RMSE_cents": 58.29630661010742, "VUV_error": 0.028160391796755432, "convert_seconds": 11.6}
+{"stage": "ablation", "number": 84, "setting": "alpha=1.0", "F0_RMSE_cents": 55.97090148925781, "VUV_error": 0.0416284052647689, "convert_seconds": 13.5}
+{"stage": "ablation", "number": 84, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 132.04147338867188, "VUV_error": 0.0970309152127334, "convert_seconds": 14.9}
+{"stage": "ablation", "number": 170, "setting": "alpha=0.0", "F0_RMSE_cents": 57.60976791381836, "VUV_error": 0.03818615751789976, "convert_seconds": 9.0}
+{"stage": "ablation", "number": 170, "setting": "alpha=0.5", "F0_RMSE_cents": 59.67494201660156, "VUV_error": 0.04023184452778725, "convert_seconds": 8.8}
+{"stage": "ablation", "number": 170, "setting": "alpha=1.0", "F0_RMSE_cents": 60.82918930053711, "VUV_error": 0.03818615751789976, "convert_seconds": 7.8}
+{"stage": "ablation", "number": 170, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 175.31961059570312, "VUV_error": 0.1141396933560477, "convert_seconds": 24.6}
+{"stage": "ablation", "number": 181, "setting": "alpha=0.0", "F0_RMSE_cents": 27.520458221435547, "VUV_error": 0.045414332055440876, "convert_seconds": 9.2}
+{"stage": "ablation", "number": 181, "setting": "alpha=0.5", "F0_RMSE_cents": 26.053192138671875, "VUV_error": 0.049837805956944856, "convert_seconds": 11.1}
+{"stage": "ablation", "number": 181, "setting": "alpha=1.0", "F0_RMSE_cents": 26.46844482421875, "VUV_error": 0.05485107637864937, "convert_seconds": 15.4}
+{"stage": "ablation", "number": 181, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 43.07876968383789, "VUV_error": 0.06517251548215866, "convert_seconds": 12.9}
+{"stage": "ablation", "number": 68, "setting": "alpha=0.0", "F0_RMSE_cents": 26.622468948364258, "VUV_error": 0.008906882591093117, "convert_seconds": 5.2}
+{"stage": "ablation", "number": 68, "setting": "alpha=0.5", "F0_RMSE_cents": 31.595901489257812, "VUV_error": 0.010526315789473684, "convert_seconds": 4.6}
+{"stage": "ablation", "number": 68, "setting": "alpha=1.0", "F0_RMSE_cents": 32.15272903442383, "VUV_error": 0.0072874493927125505, "convert_seconds": 4.0}
+{"stage": "ablation", "number": 68, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 551.2008056640625, "VUV_error": 0.1708502024291498, "convert_seconds": 8.1}
+{"stage": "ablation", "number": 93, "setting": "alpha=0.0", "F0_RMSE_cents": 71.729248046875, "VUV_error": 0.03283864856330913, "convert_seconds": 15.3}
+{"stage": "ablation", "number": 93, "setting": "alpha=0.5", "F0_RMSE_cents": 71.61193084716797, "VUV_error": 0.03441742974423745, "convert_seconds": 16.5}
+{"stage": "ablation", "number": 93, "setting": "alpha=1.0", "F0_RMSE_cents": 71.87369537353516, "VUV_error": 0.040416798231765076, "convert_seconds": 11.9}
+{"stage": "ablation", "number": 93, "setting": "no-separation (alpha=0.5)", "F0_RMSE_cents": 198.7808380126953, "VUV_error": 0.07298578199052133, "convert_seconds": 23.5}
+{"stage": "features", "number": 1, "accepted": true, "seconds": 47.62, "f0_median_hz": 226.2272, "f0_p95_hz": 420.0145, "voiced_ratio": 0.8702, "unvoiced_energy_ratio": 0.0206, "lowfreq_ratio_mix": 0.3356}
+{"stage": "features", "number": 2, "accepted": true, "seconds": 29.34, "f0_median_hz": 263.6014, "f0_p95_hz": 349.3876, "voiced_ratio": 0.7353, "unvoiced_energy_ratio": 0.0068, "lowfreq_ratio_mix": 0.1458}
+{"stage": "features", "number": 3, "accepted": false, "seconds": 23.91, "f0_median_hz": 245.6514, "f0_p95_hz": 277.9816, "voiced_ratio": 0.7851, "unvoiced_energy_ratio": 0.036, "lowfreq_ratio_mix": 0.4852}
+{"stage": "features", "number": 4, "accepted": false, "seconds": 22.632, "f0_median_hz": 197.3045, "f0_p95_hz": 262.2615, "voiced_ratio": 0.8648, "unvoiced_energy_ratio": 0.0114, "lowfreq_ratio_mix": 0.4935}
+{"stage": "features", "number": 5, "accepted": true, "seconds": 51.71, "f0_median_hz": 250.5934, "f0_p95_hz": 300.5178, "voiced_ratio": 0.8159, "unvoiced_energy_ratio": 0.0045, "lowfreq_ratio_mix": 0.0285}
+{"stage": "features", "number": 6, "accepted": true, "seconds": 20.42, "f0_median_hz": 420.0597, "f0_p95_hz": 507.6366, "voiced_ratio": 0.8238, "unvoiced_energy_ratio": 0.0146, "lowfreq_ratio_mix": 0.6331}
+{"stage": "features", "number": 7, "accepted": false, "seconds": 31.88, "f0_median_hz": 240.5481, "f0_p95_hz": 392.4365, "voiced_ratio": 0.8071, "unvoiced_energy_ratio": 0.0387, "lowfreq_ratio_mix": 0.1893}
+{"stage": "features", "number": 8, "accepted": true, "seconds": 31.62, "f0_median_hz": 232.5722, "f0_p95_hz": 281.5495, "voiced_ratio": 0.663, "unvoiced_energy_ratio": 0.0178, "lowfreq_ratio_mix": 0.3385}
+{"stage": "features", "number": 9, "accepted": false, "seconds": 25.551, "f0_median_hz": 208.8663, "f0_p95_hz": 312.9719, "voiced_ratio": 0.7273, "unvoiced_energy_ratio": 0.0491, "lowfreq_ratio_mix": 0.5964}
+{"stage": "features", "number": 10, "accepted": true, "seconds": 25.48, "f0_median_hz": 302.845, "f0_p95_hz": 376.88, "voiced_ratio": 0.8297, "unvoiced_energy_ratio": 0.0033, "lowfreq_ratio_mix": 0.2832}
+{"stage": "features", "number": 11, "accepted": false, "seconds": 33.72, "f0_median_hz": 218.9036, "f0_p95_hz": 347.0095, "voiced_ratio": 0.7521, "unvoiced_energy_ratio": 0.0401, "lowfreq_ratio_mix": 0.5871}
+{"stage": "features", "number": 12, "accepted": false, "seconds": 59.92, "f0_median_hz": 216.8146, "f0_p95_hz": 326.933, "voiced_ratio": 0.894, "unvoiced_energy_ratio": 0.017, "lowfreq_ratio_mix": 0.5063}
+{"stage": "features", "number": 13, "accepted": false, "seconds": 25.42, "f0_median_hz": 246.7276, "f0_p95_hz": 352.6694, "voiced_ratio": 0.9516, "unvoiced_energy_ratio": 0.0057, "lowfreq_ratio_mix": 0.3634}
+{"stage": "features", "number": 14, "accepted": true, "seconds": 23.98, "f0_median_hz": 270.3651, "f0_p95_hz": 402.3258, "voiced_ratio": 0.8158, "unvoiced_energy_ratio": 0.0262, "lowfreq_ratio_mix": 0.5586}
+{"stage": "features", "number": 15, "accepted": true, "seconds": 35.08, "f0_median_hz": 260.17, "f0_p95_hz": 352.9115, "voiced_ratio": 0.7364, "unvoiced_energy_ratio": 0.0187, "lowfreq_ratio_mix": 0.1984}
+{"stage": "features", "number": 16, "accepted": false, "seconds": 30.3, "f0_median_hz": 132.192, "f0_p95_hz": 236.4141, "voiced_ratio": 0.7509, "unvoiced_energy_ratio": 0.0333, "lowfreq_ratio_mix": 0.6418}
+{"stage": "features", "number": 17, "accepted": false, "seconds": 54.16, "f0_median_hz": 373.6466, "f0_p95_hz": 533.272, "voiced_ratio": 0.8156, "unvoiced_energy_ratio": 0.0165, "lowfreq_ratio_mix": 0.5666}
+{"stage": "features", "number": 18, "accepted": true, "seconds": 27.892, "f0_median_hz": 339.8453, "f0_p95_hz": 418.2346, "voiced_ratio": 0.8011, "unvoiced_energy_ratio": 0.0121, "lowfreq_ratio_mix": 0.0831}
+{"stage": "features", "number": 19, "accepted": true, "seconds": 67.889, "f0_median_hz": 233.7945, "f0_p95_hz": 279.4977, "voiced_ratio": 0.7433, "unvoiced_energy_ratio": 0.0228, "lowfreq_ratio_mix": 0.2197}
+{"stage": "features", "number": 20, "accepted": true, "seconds": 30.28, "f0_median_hz": 283.8983, "f0_p95_hz": 405.9497, "voiced_ratio": 0.7049, "unvoiced_energy_ratio": 0.0326, "lowfreq_ratio_mix": 0.2614}
+{"stage": "features", "number": 21, "accepted": false, "seconds": 22.4, "f0_median_hz": 367.5708, "f0_p95_hz": 424.3804, "voiced_ratio": 0.8809, "unvoiced_energy_ratio": 0.0162, "lowfreq_ratio_mix": 0.329}
+{"stage": "features", "number": 22, "accepted": true, "seconds": 59.48, "f0_median_hz": 294.4644, "f0_p95_hz": 438.8421, "voiced_ratio": 0.8101, "unvoiced_energy_ratio": 0.0251, "lowfreq_ratio_mix": 0.2103}
+{"stage": "features", "number": 23, "accepted": true, "seconds": 34.24, "f0_median_hz": 219.8267, "f0_p95_hz": 317.1292, "voiced_ratio": 0.7685, "unvoiced_energy_ratio": 0.0203, "lowfreq_ratio_mix": 0.3048}
+{"stage": "features", "number": 24, "accepted": true, "seconds": 50.84, "f0_median_hz": 290.7023, "f0_p95_hz": 379.3792, "voiced_ratio": 0.7654, "unvoiced_energy_ratio": 0.0019, "lowfreq_ratio_mix": 0.0148}
+{"stage": "features", "number": 25, "accepted": true, "seconds": 30.291, "f0_median_hz": 391.0179, "f0_p95_hz": 523.6299, "voiced_ratio": 0.8597, "unvoiced_energy_ratio": 0.0082, "lowfreq_ratio_mix": 0.2662}
+{"stage": "features", "number": 26, "accepted": true, "seconds": 23.44, "f0_median_hz": 278.3808, "f0_p95_hz": 428.1798, "voiced_ratio": 0.594, "unvoiced_energy_ratio": 0.0157, "lowfreq_ratio_mix": 0.1948}
+{"stage": "features", "number": 27, "accepted": true, "seconds": 60.73, "f0_median_hz": 349.013, "f0_p95_hz": 464.758, "voiced_ratio": 0.7284, "unvoiced_energy_ratio": 0.0294, "lowfreq_ratio_mix": 0.0937}
+{"stage": "features", "number": 28, "accepted": false, "seconds": 56.1, "f0_median_hz": 154.9211, "f0_p95_hz": 415.0786, "voiced_ratio": 0.8603, "unvoiced_energy_ratio": 0.0401, "lowfreq_ratio_mix": 0.1765}
+{"stage": "features", "number": 29, "accepted": false, "seconds": 23.48, "f0_median_hz": 310.5759, "f0_p95_hz": 413.45, "voiced_ratio": 0.8727, "unvoiced_energy_ratio": 0.0164, "lowfreq_ratio_mix": 0.3648}
+{"stage": "features", "number": 30, "accepted": true, "seconds": 55.14, "f0_median_hz": 307.8885, "f0_p95_hz": 411.3014, "voiced_ratio": 0.7217, "unvoiced_energy_ratio": 0.0042, "lowfreq_ratio_mix": 0.2357}
+{"stage": "features", "number": 31, "accepted": true, "seconds": 33.08, "f0_median_hz": 336.0505, "f0_p95_hz": 493.9732, "voiced_ratio": 0.854, "unvoiced_energy_ratio": 0.01, "lowfreq_ratio_mix": 0.2818}
+{"stage": "features", "number": 32, "accepted": false, "seconds": 24.953, "f0_median_hz": 125.6555, "f0_p95_hz": 165.0595, "voiced_ratio": 0.8634, "unvoiced_energy_ratio": 0.0096, "lowfreq_ratio_mix": 0.3726}
+{"stage": "features", "number": 33, "accepted": false, "seconds": 41.068, "f0_median_hz": 177.2613, "f0_p95_hz": 313.9926, "voiced_ratio": 0.7526, "unvoiced_energy_ratio": 0.0177, "lowfreq_ratio_mix": 0.6126}
+{"stage": "features", "number": 34, "accepted": true, "seconds": 25.26, "f0_median_hz": 293.8425, "f0_p95_hz": 347.5027, "voiced_ratio": 0.7598, "unvoiced_energy_ratio": 0.0391, "lowfreq_ratio_mix": 0.5623}
+{"stage": "features", "number": 35, "accepted": false, "seconds": 44.55, "f0_median_hz": 280.647, "f0_p95_hz": 399.1978, "voiced_ratio": 0.7861, "unvoiced_energy_ratio": 0.0651, "lowfreq_ratio_mix": 0.5002}
+{"stage": "features", "number": 36, "accepted": false, "seconds": 44.36, "f0_median_hz": 219.6077, "f0_p95_hz": 308.2787, "voiced_ratio": 0.7854, "unvoiced_energy_ratio": 0.0109, "lowfreq_ratio_mix": 0.4919}
+{"stage": "features", "number": 37, "accepted": true, "seconds": 31.22, "f0_median_hz": 330.7209, "f0_p95_hz": 480.1748, "voiced_ratio": 0.788, "unvoiced_energy_ratio": 0.0129, "lowfreq_ratio_mix": 0.1079}
+{"stage": "features", "number": 38, "accepted": true, "seconds": 27.82, "f0_median_hz": 363.1976, "f0_p95_hz": 441.1902, "voiced_ratio": 0.7779, "unvoiced_energy_ratio": 0.0686, "lowfreq_ratio_mix": 0.2312}
+{"stage": "features", "number": 39, "accepted": false, "seconds": 27.7, "f0_median_hz": 335.4311, "f0_p95_hz": 523.5995, "voiced_ratio": 0.9228, "unvoiced_energy_ratio": 0.0077, "lowfreq_ratio_mix": 0.3642}
+{"stage": "features", "number": 40, "accepted": false, "seconds": 33.98, "f0_median_hz": 325.7924, "f0_p95_hz": 412.364, "voiced_ratio": 0.9217, "unvoiced_energy_ratio": 0.0214, "lowfreq_ratio_mix": 0.3415}
+{"stage": "features", "number": 41, "accepted": true, "seconds": 29.54, "f0_median_hz": 347.0262, "f0_p95_hz": 544.5316, "voiced_ratio": 0.7455, "unvoiced_energy_ratio": 0.0159, "lowfreq_ratio_mix": 0.2674}
+{"stage": "features", "number": 42, "accepted": true, "seconds": 30.32, "f0_median_hz": 432.4205, "f0_p95_hz": 497.801, "voiced_ratio": 0.9014, "unvoiced_energy_ratio": 0.023, "lowfreq_ratio_mix": 0.3322}
+{"stage": "features", "number": 43, "accepted": true, "seconds": 31.0, "f0_median_hz": 280.7161, "f0_p95_hz": 374.51, "voiced_ratio": 0.8143, "unvoiced_energy_ratio": 0.0189, "lowfreq_ratio_mix": 0.3406}
+{"stage": "features", "number": 44, "accepted": false, "seconds": 25.42, "f0_median_hz": 415.7827, "f0_p95_hz": 470.221, "voiced_ratio": 0.919, "unvoiced_energy_ratio": 0.0058, "lowfreq_ratio_mix": 0.4314}
+{"stage": "features", "number": 45, "accepted": true, "seconds": 45.52, "f0_median_hz": 338.2452, "f0_p95_hz": 531.495, "voiced_ratio": 0.747, "unvoiced_energy_ratio": 0.0235, "lowfreq_ratio_mix": 0.5337}
+{"stage": "features", "number": 46, "accepted": true, "seconds": 30.88, "f0_median_hz": 372.3191, "f0_p95_hz": 502.0338, "voiced_ratio": 0.8258, "unvoiced_energy_ratio": 0.012, "lowfreq_ratio_mix": 0.175}
+{"stage": "features", "number": 47, "accepted": false, "seconds": 27.9, "f0_median_hz": 308.5553, "f0_p95_hz": 414.9095, "voiced_ratio": 0.8925, "unvoiced_energy_ratio": 0.0045, "lowfreq_ratio_mix": 0.3241}
+{"stage": "features", "number": 48, "accepted": true, "seconds": 62.22, "f0_median_hz": 310.4357, "f0_p95_hz": 413.3333, "voiced_ratio": 0.815, "unvoiced_energy_ratio": 0.0253, "lowfreq_ratio_mix": 0.12}
+{"stage": "features", "number": 49, "accepted": false, "seconds": 36.19, "f0_median_hz": 328.4545, "f0_p95_hz": 441.7635, "voiced_ratio": 0.9646, "unvoiced_energy_ratio": 0.0114, "lowfreq_ratio_mix": 0.4038}
+{"stage": "features", "number": 50, "accepted": false, "seconds": 15.02, "f0_median_hz": 260.7345, "f0_p95_hz": 288.8906, "voiced_ratio": 0.9069, "unvoiced_energy_ratio": 0.0102, "lowfreq_ratio_mix": 0.6312}
+{"stage": "features", "number": 51, "accepted": true, "seconds": 54.24, "f0_median_hz": 368.8053, "f0_p95_hz": 498.1743, "voiced_ratio": 0.8428, "unvoiced_energy_ratio": 0.0394, "lowfreq_ratio_mix": 0.3438}
+{"stage": "features", "number": 52, "accepted": false, "seconds": 27.92, "f0_median_hz": 261.9105, "f0_p95_hz": 337.6199, "voiced_ratio": 0.8367, "unvoiced_energy_ratio": 0.0113, "lowfreq_ratio_mix": 0.5588}
+{"stage": "features", "number": 53, "accepted": true, "seconds": 53.12, "f0_median_hz": 278.1017, "f0_p95_hz": 345.0378, "voiced_ratio": 0.8415, "unvoiced_energy_ratio": 0.0349, "lowfreq_ratio_mix": 0.3176}
+{"stage": "features", "number": 54, "accepted": false, "seconds": 52.08, "f0_median_hz": 237.0447, "f0_p95_hz": 467.2698, "voiced_ratio": 0.5921, "unvoiced_energy_ratio": 0.0255, "lowfreq_ratio_mix": 0.617}
+{"stage": "features", "number": 55, "accepted": true, "seconds": 37.26, "f0_median_hz": 405.8916, "f0_p95_hz": 523.5048, "voiced_ratio": 0.78, "unvoiced_energy_ratio": 0.0264, "lowfreq_ratio_mix": 0.223}
+{"stage": "features", "number": 56, "accepted": false, "seconds": 20.96, "f0_median_hz": 487.4753, "f0_p95_hz": 652.6378, "voiced_ratio": 0.7754, "unvoiced_energy_ratio": 0.0204, "lowfreq_ratio_mix": 0.156}
+{"stage": "features", "number": 57, "accepted": true, "seconds": 31.78, "f0_median_hz": 295.3515, "f0_p95_hz": 443.7272, "voiced_ratio": 0.7776, "unvoiced_energy_ratio": 0.0224, "lowfreq_ratio_mix": 0.1372}
+{"stage": "features", "number": 58, "accepted": true, "seconds": 42.39, "f0_median_hz": 348.6301, "f0_p95_hz": 443.2159, "voiced_ratio": 0.729, "unvoiced_energy_ratio": 0.0262, "lowfreq_ratio_mix": 0.0817}
+{"stage": "features", "number": 59, "accepted": false, "seconds": 41.0, "f0_median_hz": 354.2025, "f0_p95_hz": 555.5142, "voiced_ratio": 0.7688, "unvoiced_energy_ratio": 0.0549, "lowfreq_ratio_mix": 0.6354}
+{"stage": "features", "number": 60, "accepted": false, "seconds": 23.862, "f0_median_hz": 317.5866, "f0_p95_hz": 435.75, "voiced_ratio": 0.951, "unvoiced_energy_ratio": 0.0028, "lowfreq_ratio_mix": 0.3067}
+{"stage": "features", "number": 61, "accepted": false, "seconds": 20.5, "f0_median_hz": 303.1949, "f0_p95_hz": 309.1859, "voiced_ratio": 0.8493, "unvoiced_energy_ratio": 0.0244, "lowfreq_ratio_mix": 0.6703}
+{"stage": "features", "number": 62, "accepted": true, "seconds": 31.3, "f0_median_hz": 391.1539, "f0_p95_hz": 559.9657, "voiced_ratio": 0.9048, "unvoiced_energy_ratio": 0.0079, "lowfreq_ratio_mix": 0.1212}
+{"stage": "features", "number": 63, "accepted": true, "seconds": 27.4, "f0_median_hz": 339.5573, "f0_p95_hz": 554.3699, "voiced_ratio": 0.7997, "unvoiced_energy_ratio": 0.0222, "lowfreq_ratio_mix": 0.4271}
+{"stage": "features", "number": 64, "accepted": false, "seconds": 37.16, "f0_median_hz": 409.999, "f0_p95_hz": 647.8271, "voiced_ratio": 0.869, "unvoiced_energy_ratio": 0.0617, "lowfreq_ratio_mix": 0.3281}
+{"stage": "features", "number": 65, "accepted": true, "seconds": 32.74, "f0_median_hz": 273.003, "f0_p95_hz": 358.9171, "voiced_ratio": 0.8208, "unvoiced_energy_ratio": 0.0276, "lowfreq_ratio_mix": 0.0755}
+{"stage": "features", "number": 66, "accepted": false, "seconds": 46.89, "f0_median_hz": 214.9529, "f0_p95_hz": 303.8603, "voiced_ratio": 0.7864, "unvoiced_energy_ratio": 0.0869, "lowfreq_ratio_mix": 0.4018}
+{"stage": "features", "number": 67, "accepted": false, "seconds": 56.03, "f0_median_hz": 332.1609, "f0_p95_hz": 670.3344, "voiced_ratio": 0.81, "unvoiced_energy_ratio": 0.0197, "lowfreq_ratio_mix": 0.6229}
+{"stage": "features", "number": 68, "accepted": false, "seconds": 12.36, "f0_median_hz": 434.3592, "f0_p95_hz": 626.9615, "voiced_ratio": 0.8496, "unvoiced_energy_ratio": 0.005, "lowfreq_ratio_mix": 0.0355}
+{"stage": "features", "number": 69, "accepted": false, "seconds": 42.24, "f0_median_hz": 465.6736, "f0_p95_hz": 698.7759, "voiced_ratio": 0.7569, "unvoiced_energy_ratio": 0.0307, "lowfreq_ratio_mix": 0.3507}
+{"stage": "features", "number": 70, "accepted": true, "seconds": 20.52, "f0_median_hz": 390.4889, "f0_p95_hz": 519.1127, "voiced_ratio": 0.8281, "unvoiced_energy_ratio": 0.0478, "lowfreq_ratio_mix": 0.5243}
+{"stage": "features", "number": 71, "accepted": false, "seconds": 17.01, "f0_median_hz": 247.5711, "f0_p95_hz": 475.8166, "voiced_ratio": 0.7891, "unvoiced_energy_ratio": 0.0175, "lowfreq_ratio_mix": 0.1459}
+{"stage": "features", "number": 72, "accepted": false, "seconds": 43.56, "f0_median_hz": 173.3318, "f0_p95_hz": 236.9508, "voiced_ratio": 0.7886, "unvoiced_energy_ratio": 0.0081, "lowfreq_ratio_mix": 0.0213}
+{"stage": "features", "number": 73, "accepted": true, "seconds": 30.38, "f0_median_hz": 244.1552, "f0_p95_hz": 337.325, "voiced_ratio": 0.7756, "unvoiced_energy_ratio": 0.0688, "lowfreq_ratio_mix": 0.3885}
+{"stage": "features", "number": 74, "accepted": false, "seconds": 19.1, "f0_median_hz": 330.4393, "f0_p95_hz": 412.7948, "voiced_ratio": 0.5474, "unvoiced_energy_ratio": 0.0149, "lowfreq_ratio_mix": 0.5745}
+{"stage": "features", "number": 75, "accepted": false, "seconds": 32.28, "f0_median_hz": 249.6567, "f0_p95_hz": 370.3148, "voiced_ratio": 0.8975, "unvoiced_energy_ratio": 0.0253, "lowfreq_ratio_mix": 0.3384}
+{"stage": "features", "number": 76, "accepted": true, "seconds": 33.401, "f0_median_hz": 351.1399, "f0_p95_hz": 454.3795, "voiced_ratio": 0.8893, "unvoiced_energy_ratio": 0.0073, "lowfreq_ratio_mix": 0.2143}
+{"stage": "features", "number": 77, "accepted": true, "seconds": 31.94, "f0_median_hz": 394.3465, "f0_p95_hz": 525.5579, "voiced_ratio": 0.8016, "unvoiced_energy_ratio": 0.033, "lowfreq_ratio_mix": 0.272}
+{"stage": "features", "number": 78, "accepted": false, "seconds": 25.688, "f0_median_hz": 413.7557, "f0_p95_hz": 495.1385, "voiced_ratio": 0.8556, "unvoiced_energy_ratio": 0.0221, "lowfreq_ratio_mix": 0.6784}
+{"stage": "features", "number": 79, "accepted": false, "seconds": 26.32, "f0_median_hz": 290.8245, "f0_p95_hz": 439.8816, "voiced_ratio": 0.7482, "unvoiced_energy_ratio": 0.0516, "lowfreq_ratio_mix": 0.3843}
+{"stage": "features", "number": 80, "accepted": false, "seconds": 40.71, "f0_median_hz": 325.1335, "f0_p95_hz": 442.0977, "voiced_ratio": 0.8539, "unvoiced_energy_ratio": 0.0178, "lowfreq_ratio_mix": 0.3386}
+{"stage": "features", "number": 81, "accepted": false, "seconds": 43.48, "f0_median_hz": 264.1518, "f0_p95_hz": 373.8541, "voiced_ratio": 0.8298, "unvoiced_energy_ratio": 0.0043, "lowfreq_ratio_mix": 0.13}
+{"stage": "features", "number": 82, "accepted": false, "seconds": 41.5, "f0_median_hz": 274.3227, "f0_p95_hz": 391.8553, "voiced_ratio": 0.821, "unvoiced_energy_ratio": 0.0239, "lowfreq_ratio_mix": 0.7217}
+{"stage": "features", "number": 83, "accepted": true, "seconds": 28.62, "f0_median_hz": 357.8742, "f0_p95_hz": 487.8648, "voiced_ratio": 0.7363, "unvoiced_energy_ratio": 0.0351, "lowfreq_ratio_mix": 0.2986}
+{"stage": "features", "number": 84, "accepted": false, "seconds": 32.7, "f0_median_hz": 259.1166, "f0_p95_hz": 351.9124, "voiced_ratio": 0.7646, "unvoiced_energy_ratio": 0.025, "lowfreq_ratio_mix": 0.7794}
+{"stage": "features", "number": 85, "accepted": false, "seconds": 43.183, "f0_median_hz": 283.7471, "f0_p95_hz": 344.8511, "voiced_ratio": 0.9118, "unvoiced_energy_ratio": 0.0116, "lowfreq_ratio_mix": 0.0001}
+{"stage": "features", "number": 86, "accepted": false, "seconds": 24.52, "f0_median_hz": 221.2985, "f0_p95_hz": 330.0768, "voiced_ratio": 0.8634, "unvoiced_energy_ratio": 0.0075, "lowfreq_ratio_mix": 0.2548}
+{"stage": "features", "number": 87, "accepted": true, "seconds": 32.26, "f0_median_hz": 378.669, "f0_p95_hz": 551.7778, "voiced_ratio": 0.9126, "unvoiced_energy_ratio": 0.0015, "lowfreq_ratio_mix": 0.4998}
+{"stage": "features", "number": 88, "accepted": false, "seconds": 28.12, "f0_median_hz": 270.3199, "f0_p95_hz": 491.586, "voiced_ratio": 0.8809, "unvoiced_energy_ratio": 0.0312, "lowfreq_ratio_mix": 0.3907}
+{"stage": "features", "number": 89, "accepted": true, "seconds": 22.72, "f0_median_hz": 217.6429, "f0_p95_hz": 326.884, "voiced_ratio": 0.8077, "unvoiced_energy_ratio": 0.0178, "lowfreq_ratio_mix": 0.2302}
+{"stage": "features", "number": 90, "accepted": false, "seconds": 41.869, "f0_median_hz": 377.4133, "f0_p95_hz": 569.3932, "voiced_ratio": 0.8111, "unvoiced_energy_ratio": 0.0244, "lowfreq_ratio_mix": 0.495}
+{"stage": "features", "number": 91, "accepted": false, "seconds": 31.089, "f0_median_hz": 239.0274, "f0_p95_hz": 318.2386, "voiced_ratio": 0.8459, "unvoiced_energy_ratio": 0.0296, "lowfreq_ratio_mix": 0.6977}
+{"stage": "features", "number": 92, "accepted": false, "seconds": 28.84, "f0_median_hz": 301.4736, "f0_p95_hz": 400.3769, "voiced_ratio": 0.7965, "unvoiced_energy_ratio": 0.0081, "lowfreq_ratio_mix": 0.0729}
+{"stage": "features", "number": 93, "accepted": false, "seconds": 31.68, "f0_median_hz": 310.8613, "f0_p95_hz": 360.3394, "voiced_ratio": 0.8615, "unvoiced_energy_ratio": 0.041, "lowfreq_ratio_mix": 0.4}
+{"stage": "features", "number": 94, "accepted": false, "seconds": 28.4, "f0_median_hz": 370.6543, "f0_p95_hz": 445.8611, "voiced_ratio": 0.7511, "unvoiced_energy_ratio": 0.0264, "lowfreq_ratio_mix": 0.0011}
+{"stage": "features", "number": 95, "accepted": false, "seconds": 29.94, "f0_median_hz": 298.8795, "f0_p95_hz": 380.2733, "voiced_ratio": 0.8357, "unvoiced_energy_ratio": 0.013, "lowfreq_ratio_mix": 0.4787}
+{"stage": "features", "number": 96, "accepted": true, "seconds": 32.28, "f0_median_hz": 345.5198, "f0_p95_hz": 442.5457, "voiced_ratio": 0.6259, "unvoiced_energy_ratio": 0.0069, "lowfreq_ratio_mix": 0.3143}
+{"stage": "features", "number": 97, "accepted": false, "seconds": 23.86, "f0_median_hz": 294.0251, "f0_p95_hz": 373.358, "voiced_ratio": 0.7243, "unvoiced_energy_ratio": 0.0464, "lowfreq_ratio_mix": 0.5931}
+{"stage": "features", "number": 98, "accepted": false, "seconds": 30.089, "f0_median_hz": 166.4631, "f0_p95_hz": 245.8778, "voiced_ratio": 0.7564, "unvoiced_energy_ratio": 0.0096, "lowfreq_ratio_mix": 0.0362}
+{"stage": "features", "number": 99, "accepted": false, "seconds": 29.564, "f0_median_hz": 271.2057, "f0_p95_hz": 371.4391, "voiced_ratio": 0.7731, "unvoiced_energy_ratio": 0.008, "lowfreq_ratio_mix": 0.5598}
+{"stage": "features", "number": 100, "accepted": true, "seconds": 32.44, "f0_median_hz": 328.9544, "f0_p95_hz": 393.4758, "voiced_ratio": 0.8136, "unvoiced_energy_ratio": 0.0169, "lowfreq_ratio_mix": 0.2811}
+{"stage": "features", "number": 101, "accepted": true, "seconds": 31.16, "f0_median_hz": 349.3148, "f0_p95_hz": 420.5437, "voiced_ratio": 0.666, "unvoiced_energy_ratio": 0.0345, "lowfreq_ratio_mix": 0.4778}
+{"stage": "features", "number": 102, "accepted": false, "seconds": 25.67, "f0_median_hz": 290.6633, "f0_p95_hz": 391.3478, "voiced_ratio": 0.7874, "unvoiced_energy_ratio": 0.0332, "lowfreq_ratio_mix": 0.553}
+{"stage": "features", "number": 103, "accepted": true, "seconds": 21.04, "f0_median_hz": 383.4205, "f0_p95_hz": 554.0977, "voiced_ratio": 0.7762, "unvoiced_energy_ratio": 0.0077, "lowfreq_ratio_mix": 0.3365}
+{"stage": "features", "number": 104, "accepted": true, "seconds": 33.5, "f0_median_hz": 315.6685, "f0_p95_hz": 440.4495, "voiced_ratio": 0.8591, "unvoiced_energy_ratio": 0.0403, "lowfreq_ratio_mix": 0.4068}
+{"stage": "features", "number": 105, "accepted": true, "seconds": 35.06, "f0_median_hz": 351.4407, "f0_p95_hz": 478.5558, "voiced_ratio": 0.7867, "unvoiced_energy_ratio": 0.042, "lowfreq_ratio_mix": 0.5847}
+{"stage": "features", "number": 106, "accepted": true, "seconds": 31.72, "f0_median_hz": 411.4675, "f0_p95_hz": 504.2634, "voiced_ratio": 0.7576, "unvoiced_energy_ratio": 0.0199, "lowfreq_ratio_mix": 0.1691}
+{"stage": "features", "number": 107, "accepted": true, "seconds": 27.623, "f0_median_hz": 368.8479, "f0_p95_hz": 466.1803, "voiced_ratio": 0.76, "unvoiced_energy_ratio": 0.0222, "lowfreq_ratio_mix": 0.3538}
+{"stage": "features", "number": 108, "accepted": true, "seconds": 27.923, "f0_median_hz": 387.8256, "f0_p95_hz": 472.2852, "voiced_ratio": 0.7963, "unvoiced_energy_ratio": 0.063, "lowfreq_ratio_mix": 0.1267}
+{"stage": "features", "number": 110, "accepted": true, "seconds": 27.75, "f0_median_hz": 269.8144, "f0_p95_hz": 393.0719, "voiced_ratio": 0.839, "unvoiced_energy_ratio": 0.0197, "lowfreq_ratio_mix": 0.2773}
+{"stage": "features", "number": 111, "accepted": true, "seconds": 33.96, "f0_median_hz": 416.942, "f0_p95_hz": 512.3695, "voiced_ratio": 0.7975, "unvoiced_energy_ratio": 0.0415, "lowfreq_ratio_mix": 0.1652}
+{"stage": "features", "number": 112, "accepted": true, "seconds": 39.72, "f0_median_hz": 278.5703, "f0_p95_hz": 440.2993, "voiced_ratio": 0.817, "unvoiced_energy_ratio": 0.0133, "lowfreq_ratio_mix": 0.4737}
+{"stage": "features", "number": 113, "accepted": false, "seconds": 29.92, "f0_median_hz": 377.7675, "f0_p95_hz": 556.0808, "voiced_ratio": 0.8423, "unvoiced_energy_ratio": 0.0109, "lowfreq_ratio_mix": 0.2655}
+{"stage": "features", "number": 114, "accepted": true, "seconds": 34.349, "f0_median_hz": 315.1197, "f0_p95_hz": 417.2429, "voiced_ratio": 0.7939, "unvoiced_energy_ratio": 0.037, "lowfreq_ratio_mix": 0.1246}
+{"stage": "features", "number": 115, "accepted": false, "seconds": 32.65, "f0_median_hz": 293.5481, "f0_p95_hz": 394.3493, "voiced_ratio": 0.7961, "unvoiced_energy_ratio": 0.0343, "lowfreq_ratio_mix": 0.3834}
+{"stage": "features", "number": 116, "accepted": false, "seconds": 26.22, "f0_median_hz": 329.1703, "f0_p95_hz": 443.3942, "voiced_ratio": 0.7438, "unvoiced_energy_ratio": 0.0068, "lowfreq_ratio_mix": 0.1511}
+{"stage": "features", "number": 117, "accepted": false, "seconds": 31.42, "f0_median_hz": 267.2421, "f0_p95_hz": 354.9098, "voiced_ratio": 0.7665, "unvoiced_energy_ratio": 0.0596, "lowfreq_ratio_mix": 0.2007}
+{"stage": "features", "number": 118, "accepted": true, "seconds": 24.038, "f0_median_hz": 348.4702, "f0_p95_hz": 441.739, "voiced_ratio": 0.7962, "unvoiced_energy_ratio": 0.0322, "lowfreq_ratio_mix": 0.5}
+{"stage": "features", "number": 119, "accepted": false, "seconds": 28.2, "f0_median_hz": 267.2056, "f0_p95_hz": 347.0108, "voiced_ratio": 0.8607, "unvoiced_energy_ratio": 0.0612, "lowfreq_ratio_mix": 0.1802}
+{"stage": "features", "number": 120, "accepted": true, "seconds": 31.24, "f0_median_hz": 347.6649, "f0_p95_hz": 461.1298, "voiced_ratio": 0.8435, "unvoiced_energy_ratio": 0.0209, "lowfreq_ratio_mix": 0.2706}
+{"stage": "features", "number": 121, "accepted": true, "seconds": 23.12, "f0_median_hz": 334.2383, "f0_p95_hz": 494.741, "voiced_ratio": 0.8176, "unvoiced_energy_ratio": 0.0328, "lowfreq_ratio_mix": 0.3212}
+{"stage": "features", "number": 122, "accepted": true, "seconds": 38.7, "f0_median_hz": 328.7, "f0_p95_hz": 521.9934, "voiced_ratio": 0.7742, "unvoiced_energy_ratio": 0.0313, "lowfreq_ratio_mix": 0.6156}
+{"stage": "features", "number": 123, "accepted": true, "seconds": 28.64, "f0_median_hz": 311.4007, "f0_p95_hz": 524.619, "voiced_ratio": 0.8318, "unvoiced_energy_ratio": 0.0127, "lowfreq_ratio_mix": 0.1788}
+{"stage": "features", "number": 124, "accepted": true, "seconds": 23.96, "f0_median_hz": 439.6204, "f0_p95_hz": 551.1777, "voiced_ratio": 0.8052, "unvoiced_energy_ratio": 0.0092, "lowfreq_ratio_mix": 0.0227}
+{"stage": "features", "number": 125, "accepted": true, "seconds": 19.54, "f0_median_hz": 282.061, "f0_p95_hz": 438.0483, "voiced_ratio": 0.7105, "unvoiced_energy_ratio": 0.0098, "lowfreq_ratio_mix": 0.0713}
+{"stage": "features", "number": 126, "accepted": true, "seconds": 32.42, "f0_median_hz": 343.33, "f0_p95_hz": 433.9523, "voiced_ratio": 0.6713, "unvoiced_energy_ratio": 0.1092, "lowfreq_ratio_mix": 0.0543}
+{"stage": "features", "number": 127, "accepted": false, "seconds": 27.52, "f0_median_hz": 311.3893, "f0_p95_hz": 413.6982, "voiced_ratio": 0.8082, "unvoiced_energy_ratio": 0.0352, "lowfreq_ratio_mix": 0.0133}
+{"stage": "features", "number": 128, "accepted": false, "seconds": 43.86, "f0_median_hz": 372.7531, "f0_p95_hz": 495.2782, "voiced_ratio": 0.8142, "unvoiced_energy_ratio": 0.0327, "lowfreq_ratio_mix": 0.5041}
+{"stage": "features", "number": 130, "accepted": false, "seconds": 38.36, "f0_median_hz": 346.7748, "f0_p95_hz": 468.6749, "voiced_ratio": 0.8121, "unvoiced_energy_ratio": 0.0145, "lowfreq_ratio_mix": 0.0877}
+{"stage": "features", "number": 131, "accepted": true, "seconds": 50.68, "f0_median_hz": 413.6869, "f0_p95_hz": 503.7421, "voiced_ratio": 0.7842, "unvoiced_energy_ratio": 0.0193, "lowfreq_ratio_mix": 0.1537}
+{"stage": "features", "number": 132, "accepted": false, "seconds": 21.86, "f0_median_hz": 392.0971, "f0_p95_hz": 525.4576, "voiced_ratio": 0.807, "unvoiced_energy_ratio": 0.0297, "lowfreq_ratio_mix": 0.5843}
+{"stage": "features", "number": 133, "accepted": true, "seconds": 34.46, "f0_median_hz": 413.4995, "f0_p95_hz": 558.5658, "voiced_ratio": 0.7975, "unvoiced_energy_ratio": 0.0255, "lowfreq_ratio_mix": 0.1871}
+{"stage": "features", "number": 137, "accepted": true, "seconds": 24.6, "f0_median_hz": 370.6692, "f0_p95_hz": 466.5166, "voiced_ratio": 0.8537, "unvoiced_energy_ratio": 0.0188, "lowfreq_ratio_mix": 0.2642}
+{"stage": "features", "number": 138, "accepted": true, "seconds": 29.6, "f0_median_hz": 389.9684, "f0_p95_hz": 493.1277, "voiced_ratio": 0.7494, "unvoiced_energy_ratio": 0.0165, "lowfreq_ratio_mix": 0.026}
+{"stage": "features", "number": 139, "accepted": false, "seconds": 36.1, "f0_median_hz": 389.0667, "f0_p95_hz": 525.2452, "voiced_ratio": 0.8352, "unvoiced_energy_ratio": 0.0249, "lowfreq_ratio_mix": 0.4699}
+{"stage": "features", "number": 140, "accepted": true, "seconds": 20.82, "f0_median_hz": 276.4804, "f0_p95_hz": 336.0812, "voiced_ratio": 0.795, "unvoiced_energy_ratio": 0.0306, "lowfreq_ratio_mix": 0.4174}
+{"stage": "features", "number": 141, "accepted": true, "seconds": 36.3, "f0_median_hz": 346.7742, "f0_p95_hz": 466.05, "voiced_ratio": 0.8689, "unvoiced_energy_ratio": 0.0145, "lowfreq_ratio_mix": 0.1525}
+{"stage": "features", "number": 142, "accepted": true, "seconds": 40.96, "f0_median_hz": 263.5021, "f0_p95_hz": 399.8274, "voiced_ratio": 0.8516, "unvoiced_energy_ratio": 0.03, "lowfreq_ratio_mix": 0.3816}
+{"stage": "features", "number": 143, "accepted": false, "seconds": 53.04, "f0_median_hz": 310.6672, "f0_p95_hz": 417.169, "voiced_ratio": 0.7891, "unvoiced_energy_ratio": 0.0172, "lowfreq_ratio_mix": 0.3799}
+{"stage": "features", "number": 144, "accepted": true, "seconds": 47.7, "f0_median_hz": 367.1122, "f0_p95_hz": 487.0887, "voiced_ratio": 0.8361, "unvoiced_energy_ratio": 0.03, "lowfreq_ratio_mix": 0.1895}
+{"stage": "features", "number": 145, "accepted": false, "seconds": 28.0, "f0_median_hz": 328.9482, "f0_p95_hz": 495.0255, "voiced_ratio": 0.894, "unvoiced_energy_ratio": 0.0103, "lowfreq_ratio_mix": 0.1867}
+{"stage": "features", "number": 146, "accepted": true, "seconds": 52.94, "f0_median_hz": 266.1205, "f0_p95_hz": 408.3575, "voiced_ratio": 0.786, "unvoiced_energy_ratio": 0.0172, "lowfreq_ratio_mix": 0.0874}
+{"stage": "features", "number": 147, "accepted": false, "seconds": 28.58, "f0_median_hz": 403.7891, "f0_p95_hz": 637.2753, "voiced_ratio": 0.7789, "unvoiced_energy_ratio": 0.0042, "lowfreq_ratio_mix": 0.4533}
+{"stage": "features", "number": 148, "accepted": false, "seconds": 49.06, "f0_median_hz": 319.5071, "f0_p95_hz": 483.0984, "voiced_ratio": 0.7993, "unvoiced_energy_ratio": 0.0073, "lowfreq_ratio_mix": 0.3004}
+{"stage": "features", "number": 149, "accepted": false, "seconds": 27.47, "f0_median_hz": 382.6823, "f0_p95_hz": 570.7468, "voiced_ratio": 0.8388, "unvoiced_energy_ratio": 0.0149, "lowfreq_ratio_mix": 0.3066}
+{"stage": "features", "number": 150, "accepted": true, "seconds": 47.28, "f0_median_hz": 261.9257, "f0_p95_hz": 355.6144, "voiced_ratio": 0.7801, "unvoiced_energy_ratio": 0.0174, "lowfreq_ratio_mix": 0.1355}
+{"stage": "features", "number": 151, "accepted": true, "seconds": 30.92, "f0_median_hz": 348.6753, "f0_p95_hz": 419.8394, "voiced_ratio": 0.7756, "unvoiced_energy_ratio": 0.0317, "lowfreq_ratio_mix": 0.4518}
+{"stage": "features", "number": 152, "accepted": true, "seconds": 34.4, "f0_median_hz": 407.1795, "f0_p95_hz": 629.6293, "voiced_ratio": 0.7899, "unvoiced_energy_ratio": 0.0243, "lowfreq_ratio_mix": 0.5072}
+{"stage": "features", "number": 153, "accepted": false, "seconds": 47.0, "f0_median_hz": 273.8627, "f0_p95_hz": 426.7143, "voiced_ratio": 0.903, "unvoiced_energy_ratio": 0.0201, "lowfreq_ratio_mix": 0.4871}
+{"stage": "features", "number": 154, "accepted": true, "seconds": 40.84, "f0_median_hz": 404.2839, "f0_p95_hz": 546.2122, "voiced_ratio": 0.7621, "unvoiced_energy_ratio": 0.0136, "lowfreq_ratio_mix": 0.0891}
+{"stage": "features", "number": 155, "accepted": false, "seconds": 26.647, "f0_median_hz": 304.6738, "f0_p95_hz": 431.9066, "voiced_ratio": 0.8597, "unvoiced_energy_ratio": 0.0139, "lowfreq_ratio_mix": 0.29}
+{"stage": "features", "number": 156, "accepted": true, "seconds": 38.24, "f0_median_hz": 286.0288, "f0_p95_hz": 354.0831, "voiced_ratio": 0.7987, "unvoiced_energy_ratio": 0.0053, "lowfreq_ratio_mix": 0.0959}
+{"stage": "features", "number": 157, "accepted": true, "seconds": 34.56, "f0_median_hz": 416.3892, "f0_p95_hz": 621.2468, "voiced_ratio": 0.794, "unvoiced_energy_ratio": 0.0417, "lowfreq_ratio_mix": 0.3426}
+{"stage": "features", "number": 158, "accepted": true, "seconds": 36.55, "f0_median_hz": 264.6527, "f0_p95_hz": 352.6658, "voiced_ratio": 0.6532, "unvoiced_energy_ratio": 0.0313, "lowfreq_ratio_mix": 0.1684}
+{"stage": "features", "number": 159, "accepted": true, "seconds": 26.54, "f0_median_hz": 288.1942, "f0_p95_hz": 469.6451, "voiced_ratio": 0.754, "unvoiced_energy_ratio": 0.0123, "lowfreq_ratio_mix": 0.0186}
+{"stage": "features", "number": 160, "accepted": false, "seconds": 41.639, "f0_median_hz": 414.5116, "f0_p95_hz": 625.3719, "voiced_ratio": 0.762, "unvoiced_energy_ratio": 0.0487, "lowfreq_ratio_mix": 0.3057}
+{"stage": "features", "number": 161, "accepted": false, "seconds": 39.2, "f0_median_hz": 320.5401, "f0_p95_hz": 492.1667, "voiced_ratio": 0.6641, "unvoiced_energy_ratio": 0.0139, "lowfreq_ratio_mix": 0.4786}
+{"stage": "features", "number": 162, "accepted": false, "seconds": 37.04, "f0_median_hz": 349.2431, "f0_p95_hz": 474.7414, "voiced_ratio": 0.7722, "unvoiced_energy_ratio": 0.0144, "lowfreq_ratio_mix": 0.197}
+{"stage": "features", "number": 163, "accepted": true, "seconds": 24.7, "f0_median_hz": 437.4609, "f0_p95_hz": 546.5666, "voiced_ratio": 0.7321, "unvoiced_energy_ratio": 0.0107, "lowfreq_ratio_mix": 0.1345}
+{"stage": "features", "number": 164, "accepted": false, "seconds": 33.15, "f0_median_hz": 330.364, "f0_p95_hz": 480.4939, "voiced_ratio": 0.7998, "unvoiced_energy_ratio": 0.0275, "lowfreq_ratio_mix": 0.4095}
+{"stage": "features", "number": 165, "accepted": false, "seconds": 48.3, "f0_median_hz": 289.6916, "f0_p95_hz": 462.6548, "voiced_ratio": 0.8433, "unvoiced_energy_ratio": 0.1177, "lowfreq_ratio_mix": 0.1808}
+{"stage": "features", "number": 166, "accepted": false, "seconds": 38.95, "f0_median_hz": 392.4748, "f0_p95_hz": 507.1933, "voiced_ratio": 0.8347, "unvoiced_energy_ratio": 0.0089, "lowfreq_ratio_mix": 0.0331}
+{"stage": "features", "number": 167, "accepted": false, "seconds": 21.18, "f0_median_hz": 382.3873, "f0_p95_hz": 475.4611, "voiced_ratio": 0.7933, "unvoiced_energy_ratio": 0.0379, "lowfreq_ratio_mix": 0.5322}
+{"stage": "features", "number": 168, "accepted": false, "seconds": 47.48, "f0_median_hz": 386.6546, "f0_p95_hz": 527.019, "voiced_ratio": 0.8204, "unvoiced_energy_ratio": 0.0096, "lowfreq_ratio_mix": 0.1713}
+{"stage": "features", "number": 169, "accepted": true, "seconds": 26.72, "f0_median_hz": 255.0452, "f0_p95_hz": 418.3689, "voiced_ratio": 0.6962, "unvoiced_energy_ratio": 0.016, "lowfreq_ratio_mix": 0.2182}
+{"stage": "features", "number": 170, "accepted": false, "seconds": 29.36, "f0_median_hz": 355.574, "f0_p95_hz": 434.3219, "voiced_ratio": 0.8403, "unvoiced_energy_ratio": 0.0328, "lowfreq_ratio_mix": 0.25}
+{"stage": "features", "number": 171, "accepted": true, "seconds": 39.97, "f0_median_hz": 350.7453, "f0_p95_hz": 500.1446, "voiced_ratio": 0.7956, "unvoiced_energy_ratio": 0.0107, "lowfreq_ratio_mix": 0.3798}
+{"stage": "features", "number": 172, "accepted": false, "seconds": 33.48, "f0_median_hz": 207.4898, "f0_p95_hz": 373.5061, "voiced_ratio": 0.8728, "unvoiced_energy_ratio": 0.0289, "lowfreq_ratio_mix": 0.4853}
+{"stage": "features", "number": 173, "accepted": true, "seconds": 49.77, "f0_median_hz": 375.3483, "f0_p95_hz": 546.1509, "voiced_ratio": 0.8742, "unvoiced_energy_ratio": 0.0431, "lowfreq_ratio_mix": 0.5008}
+{"stage": "features", "number": 174, "accepted": true, "seconds": 39.8, "f0_median_hz": 426.4504, "f0_p95_hz": 525.902, "voiced_ratio": 0.8428, "unvoiced_energy_ratio": 0.0155, "lowfreq_ratio_mix": 0.212}
+{"stage": "features", "number": 175, "accepted": true, "seconds": 35.06, "f0_median_hz": 277.3936, "f0_p95_hz": 371.5807, "voiced_ratio": 0.8343, "unvoiced_energy_ratio": 0.0042, "lowfreq_ratio_mix": 0.3667}
+{"stage": "features", "number": 176, "accepted": false, "seconds": 32.24, "f0_median_hz": 355.3792, "f0_p95_hz": 449.5523, "voiced_ratio": 0.6989, "unvoiced_energy_ratio": 0.0304, "lowfreq_ratio_mix": 0.101}
+{"stage": "features", "number": 177, "accepted": true, "seconds": 35.51, "f0_median_hz": 374.9918, "f0_p95_hz": 660.1552, "voiced_ratio": 0.7877, "unvoiced_energy_ratio": 0.0178, "lowfreq_ratio_mix": 0.3175}
+{"stage": "features", "number": 178, "accepted": true, "seconds": 42.82, "f0_median_hz": 403.9714, "f0_p95_hz": 472.3516, "voiced_ratio": 0.7315, "unvoiced_energy_ratio": 0.0504, "lowfreq_ratio_mix": 0.4073}
+{"stage": "features", "number": 179, "accepted": true, "seconds": 30.09, "f0_median_hz": 348.2547, "f0_p95_hz": 466.4874, "voiced_ratio": 0.7997, "unvoiced_energy_ratio": 0.0139, "lowfreq_ratio_mix": 0.5816}
+{"stage": "features", "number": 180, "accepted": true, "seconds": 28.84, "f0_median_hz": 320.1345, "f0_p95_hz": 441.1931, "voiced_ratio": 0.8374, "unvoiced_energy_ratio": 0.0067, "lowfreq_ratio_mix": 0.1599}
+{"stage": "features", "number": 181, "accepted": false, "seconds": 33.925, "f0_median_hz": 439.6873, "f0_p95_hz": 630.0577, "voiced_ratio": 0.8845, "unvoiced_energy_ratio": 0.0233, "lowfreq_ratio_mix": 0.1589}
+{"stage": "features", "number": 182, "accepted": true, "seconds": 28.96, "f0_median_hz": 335.2249, "f0_p95_hz": 446.2345, "voiced_ratio": 0.8008, "unvoiced_energy_ratio": 0.0493, "lowfreq_ratio_mix": 0.1279}
+{"stage": "features", "number": 183, "accepted": true, "seconds": 38.23, "f0_median_hz": 412.0906, "f0_p95_hz": 552.4351, "voiced_ratio": 0.7586, "unvoiced_energy_ratio": 0.0928, "lowfreq_ratio_mix": 0.7358}
+{"stage": "features", "number": 184, "accepted": true, "seconds": 17.147, "f0_median_hz": 330.2628, "f0_p95_hz": 439.9526, "voiced_ratio": 0.7918, "unvoiced_energy_ratio": 0.015, "lowfreq_ratio_mix": 0.4727}
+{"stage": "features", "number": 185, "accepted": true, "seconds": 33.68, "f0_median_hz": 362.5468, "f0_p95_hz": 513.0391, "voiced_ratio": 0.8572, "unvoiced_energy_ratio": 0.0563, "lowfreq_ratio_mix": 0.408}
+{"stage": "features", "number": 186, "accepted": true, "seconds": 39.12, "f0_median_hz": 333.8342, "f0_p95_hz": 413.381, "voiced_ratio": 0.8952, "unvoiced_energy_ratio": 0.0335, "lowfreq_ratio_mix": 0.215}
+{"stage": "features", "number": 187, "accepted": false, "seconds": 44.13, "f0_median_hz": 316.4286, "f0_p95_hz": 431.7009, "voiced_ratio": 0.7975, "unvoiced_energy_ratio": 0.0295, "lowfreq_ratio_mix": 0.3178}
+{"stage": "features", "number": 188, "accepted": false, "seconds": 34.54, "f0_median_hz": 301.651, "f0_p95_hz": 434.0605, "voiced_ratio": 0.7033, "unvoiced_energy_ratio": 0.0137, "lowfreq_ratio_mix": 0.0169}
+{"stage": "features", "number": 189, "accepted": true, "seconds": 34.4, "f0_median_hz": 440.2734, "f0_p95_hz": 527.2614, "voiced_ratio": 0.7527, "unvoiced_energy_ratio": 0.0138, "lowfreq_ratio_mix": 0.3644}
+{"stage": "features", "number": 190, "accepted": true, "seconds": 34.712, "f0_median_hz": 398.4538, "f0_p95_hz": 556.5398, "voiced_ratio": 0.8638, "unvoiced_energy_ratio": 0.0148, "lowfreq_ratio_mix": 0.2622}
+{"stage": "features", "number": 191, "accepted": false, "seconds": 26.52, "f0_median_hz": 298.5503, "f0_p95_hz": 520.3928, "voiced_ratio": 0.7595, "unvoiced_energy_ratio": 0.0032, "lowfreq_ratio_mix": 0.2146}
+{"stage": "features", "number": 192, "accepted": true, "seconds": 58.14, "f0_median_hz": 293.8647, "f0_p95_hz": 394.3839, "voiced_ratio": 0.8404, "unvoiced_energy_ratio": 0.0075, "lowfreq_ratio_mix": 0.4008}
+{"stage": "features", "number": 193, "accepted": false, "seconds": 28.2, "f0_median_hz": 308.8156, "f0_p95_hz": 524.058, "voiced_ratio": 0.8189, "unvoiced_energy_ratio": 0.0577, "lowfreq_ratio_mix": 0.3416}
+{"stage": "features", "number": 194, "accepted": true, "seconds": 36.33, "f0_median_hz": 414.2547, "f0_p95_hz": 603.8954, "voiced_ratio": 0.8291, "unvoiced_energy_ratio": 0.0128, "lowfreq_ratio_mix": 0.0391}
+{"stage": "prepare_done"}
