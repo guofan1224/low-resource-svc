@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>试听 Demo · 面向真实混音场景的低资源歌声转换</title>
+<style>
+  :root { --text: #191919; --text2: #5f5f5f; --line: #e3e3e3; --accent: #257de0; --ours: #fde3d3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+         color: var(--text); background: #fff; line-height: 1.6; }
+  main { max-width: 960px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 26px; line-height: 1.35; margin: 0 0 6px; text-align: center; }
+  .en { text-align: center; color: var(--text2); font-style: italic; margin: 0 0 10px; }
+  .meta { text-align: center; color: var(--text2); margin: 0 0 6px; }
+  .links { text-align: center; margin: 12px 0 28px; }
+  .links a { display: inline-block; margin: 4px 6px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 18px;
+             color: var(--text); text-decoration: none; font-size: 14px; }
+  .links a:hover { border-color: var(--accent); color: var(--accent); }
+  h2 { font-size: 19px; border-bottom: 1px solid var(--line); padding-bottom: 6px; margin: 36px 0 14px; }
+  p { margin: 8px 0; }
+  .abstract { background: #f7f8fa; border-radius: 8px; padding: 14px 18px; font-size: 15px; }
+  figure { margin: 18px 0; text-align: center; }
+  figure img { max-width: 100%; border: 1px solid var(--line); border-radius: 6px; }
+  figcaption { color: var(--text2); font-size: 13px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 10px 0 6px; }
+  th, td { padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; text-align: left; }
+  th { font-weight: 600; color: var(--text2); font-size: 13px; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.key td { background: #fff8f4; }
+  audio { width: 260px; height: 34px; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 10px; background: var(--ours); margin-left: 6px; }
+  .note { color: var(--text2); font-size: 13px; }
+  footer { margin-top: 40px; color: var(--text2); font-size: 12.5px; border-top: 1px solid var(--line); padding-top: 12px; }
+  @media (max-width: 680px) { audio { width: 180px; } td, th { padding: 8px 4px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>面向真实混音场景的低资源歌声转换：<br>检索增强级联框架与输入分布影响分析</h1>
+  <p class="en">Low-Resource Singing Voice Conversion in the Wild — Audio Demo</p>
+  <p class="meta">何国繁 · 深度学习课程设计（2026 秋）</p>
+  <div class="links">
+    <a href="https://github.com/guofan1224/low-resource-svc">代码仓库</a>
+    <a href="2026439051-%E4%BD%95%E5%9B%BD%E7%B9%81.pdf">技术报告（PDF）</a>
+  </div>
+
+  <div class="abstract">
+    模型仅用 <b>45 分钟合成说话语音</b>（Breeze-TTS-2 生成，不含任何歌唱）训练 30 轮（RVC v2，生成器 2751 万参数），
+    再经“结构化定位 → 上下文分离 → 边界修整 → 检索增强转换 → 一致性验证”级联流水线，把真实流行歌曲的副歌转换为目标说话人的歌声。
+    本页以《起风了》副歌为例，提供各阶段的试听片段及消融对照。
+  </div>
+
+  <h2>示例：《起风了》副歌（第 157 段，已通过验收）</h2>
+  <figure>
+    <img src="demo/f5_example.png" alt="频谱与基频对比">
+    <figcaption>(a) 原曲混音；(b) 分离人声；(c) 转换结果；(d) 不分离直接转换；(e) 原唱与转换结果的基频轨迹（截取前 12 s）。</figcaption>
+  </figure>
+
+  <h2>主流程试听</h2>
+  <table>
+    <thead><tr><th>阶段</th><th>说明</th><th>试听（12 s 片段）</th></tr></thead>
+    <tbody>
+      <tr><td>① 输入</td><td>原曲混音（含伴奏与混响）</td><td><audio controls preload="none" src="demo/157/1_mix.mp3"></audio></td></tr>
+      <tr><td>② 上下文分离</td><td>MDX-Net 分离人声，前后各 2 s 上下文，经边界修整</td><td><audio controls preload="none" src="demo/157/2_vocal_separated.mp3"></audio></td></tr>
+      <tr class="key"><td>③ 检索增强转换<span class="tag">本文</span></td><td>目标说话人音色，旋律由原唱人声直接保留（α = 0.5）</td><td><audio controls preload="none" src="demo/157/3_converted_a0.5.mp3"></audio></td></tr>
+      <tr class="key"><td>④ 最终成品</td><td>转换人声 ＋ 同一分离模型得到的伴奏（逐样本对齐，残差 &lt; −80 dB）</td><td><audio controls preload="none" src="demo/157/4_cover_with_backing.mp3"></audio></td></tr>
+    </tbody>
+  </table>
+
+  <h2>消融对照</h2>
+  <table>
+    <thead><tr><th>设置</th><th>目标相似度 ↑</th><th>源泄漏 ↓</th><th>基频误差 ↓</th><th>试听（12 s 片段）</th></tr></thead>
+    <tbody>
+      <tr><td>原唱人声（未转换）</td><td class="num">0.811</td><td class="num">—</td><td class="num">—</td><td><audio controls preload="none" src="demo/157/2_vocal_separated.mp3"></audio></td></tr>
+      <tr><td>α = 0（无检索）</td><td class="num">0.951</td><td class="num">0.864</td><td class="num">74.7 音分</td><td><audio controls preload="none" src="demo/157/5_converted_a0.0.mp3"></audio></td></tr>
+      <tr class="key"><td>α = 0.5（本文）</td><td class="num">0.951</td><td class="num">0.845</td><td class="num">71.1 音分</td><td><audio controls preload="none" src="demo/157/3_converted_a0.5.mp3"></audio></td></tr>
+      <tr><td>α = 1.0（全检索）</td><td class="num">0.956</td><td class="num">0.828</td><td class="num">74.8 音分</td><td><audio controls preload="none" src="demo/157/6_converted_a1.0.mp3"></audio></td></tr>
+      <tr><td>不分离，直接转换混音</td><td class="num">0.942</td><td class="num">0.871</td><td class="num"><b>169.1 音分</b></td><td><audio controls preload="none" src="demo/157/7_no_separation_a0.5.mp3"></audio></td></tr>
+    </tbody>
+  </table>
+  <p class="note">指标为该段整段（34.6 s）实测：目标相似度 = WavLM-SV 嵌入与目标说话人参考语音的余弦相似度；源泄漏 = 与原唱分离人声的相似度；
+    基频误差 = 与原唱人声 RMVPE 基频之差的均方根。检索率越大，源泄漏越低；不分离时伴奏被一并转换，旋律误差约为分离后的 2.4 倍。
+    除④外，各片段均归一至 −18 LUFS 以便对比。</p>
+
+  <footer>
+    试听片段为 12 秒节选，仅用于学术研究展示，歌曲版权归原权利人所有。
+    引擎基于 Applio（MIT License）；分离模型 UVR-MDX-NET-Voc_FT；内容编码 ContentVec；基频 RMVPE。
+  </footer>
+</main>
+</body>
+</html>

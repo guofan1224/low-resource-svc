@@ -20,3 +20,6 @@ training/runs/
 *.mp3
 *.flac
 *.m4a
+
+# 学术展示用试听片段（12 s 节选）
+!docs/demo/**/*.mp3

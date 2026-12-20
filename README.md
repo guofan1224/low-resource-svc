@@ -4,7 +4,11 @@
 再通过“副歌定位 → 上下文分离 → 边界修整 → 检索增强转换 → 一致性验证”的级联流水线，把真实流行歌曲的副歌批量转换为目标说话人的歌声。
 共完成 189 段转换，其中 100 段通过人工主观验收。
 
-**技术报告：[`docs/技术报告.md`](docs/技术报告.md)，PDF：[`docs/2026439051-何国繁.pdf`](docs/2026439051-何国繁.pdf)**
+<p align="center">
+  <a href="https://guofan1224.github.io/low-resource-svc/"><b>🔊 在线试听 Demo</b></a> ·
+  <a href="docs/2026439051-何国繁.pdf"><b>📄 技术报告（PDF）</b></a> ·
+  <a href="docs/技术报告.md">报告 Markdown 版</a>
+</p>
 
 ## 效果示例
 
@@ -17,7 +21,15 @@
 - **(e)**：转换结果（蓝线）的基频几乎完全贴合原唱（橙线），旋律被原样保留。
 - **(d)**：不分离、直接转换混音时，开头的伴奏也被转成了“人声”，整段基频误差从 71 音分升到 **169 音分**，这说明分离前端是必要的。
 
-> 原曲与转换音频受版权保护，仓库不分发音频；示例图由 `analysis/make_example_figure.py` 从本地工作区生成。
+**试听（12 s 片段）**：在 [在线 Demo 页](https://guofan1224.github.io/low-resource-svc/) 可直接播放；音频文件也可单独下载：
+
+| ① 原曲混音 | ② 分离人声 | ③ 转换结果（α = 0.5） | ④ 最终成品（转换人声 + 伴奏） |
+|---|---|---|---|
+| [1_mix.mp3](docs/demo/157/1_mix.mp3) | [2_vocal_separated.mp3](docs/demo/157/2_vocal_separated.mp3) | [3_converted_a0.5.mp3](docs/demo/157/3_converted_a0.5.mp3) | [4_cover_with_backing.mp3](docs/demo/157/4_cover_with_backing.mp3) |
+
+消融对照：[α = 0](docs/demo/157/5_converted_a0.0.mp3) · [α = 1.0](docs/demo/157/6_converted_a1.0.mp3) · [不分离直接转换](docs/demo/157/7_no_separation_a0.5.mp3)
+
+> 试听片段为 12 秒节选，仅用于学术研究展示，歌曲版权归原权利人所有。示例图由 `analysis/make_example_figure.py` 生成。
 
 ## 主要结果（均可由 `results/` 复现）
 
@@ -66,7 +78,7 @@ analysis/
   fill_report_tables.py        生成报告表 4、表 7
   make_example_figure.py       README 效果示例图（频谱 + 基频）
   make_figures.py              报告用图（需 matplotlib）
-docs/                        技术报告（Markdown / PDF）
+docs/                        技术报告（Markdown / PDF）与在线试听页（index.html、demo/）
 AI翻唱/                       运行时工作区（歌单 / 单曲 / 成品 / 歌库），音频不入库
 ```
 
@@ -114,6 +126,6 @@ bash run.sh convert --input 干声.wav --index-rate 0.75 --output AI翻唱/ablat
 - 模型：VITS（Kim et al., ICML 2021）、HiFi-GAN（Kong et al., NeurIPS 2020）、NSF（Wang et al., TASLP 2020）、ContentVec（Qian et al., ICML 2022）、RMVPE（Wei et al., Interspeech 2023）、Faiss（Johnson et al.）、WavLM（Chen et al., JSTSP 2022）
 - 分离：UVR-MDX-NET-Voc_FT（KUIELab-MDX-Net, Kim et al., 2021；UVR 项目），python-audio-separator
 - 副歌检测：pychorus；响度：EBU R128 / ITU-R BS.1770（ffmpeg loudnorm）
-- 训练语音：Breeze-TTS-2 合成；测试数据：网易云音乐公开接口（仅研究用途，不分发音频）
+- 训练语音：Breeze-TTS-2 合成；测试数据：网易云音乐公开接口（仅研究用途，仅提供 12 s 示例片段）
 
 除上述开源项目外，`tools/` 与 `analysis/` 中的代码为本项目编写。
